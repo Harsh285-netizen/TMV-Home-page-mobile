@@ -344,7 +344,11 @@ class Btali_DD_Admin_Actions {
 	 * @return mixed
 	 */
 	private static function order_status( array $in ) {
-		$res = Btali_DD_Order_Manager::admin_set_status( absint( $in['order_id'] ?? 0 ), sanitize_key( $in['status'] ?? '' ), sanitize_textarea_field( $in['note'] ?? '' ) );
+		$note = trim( sanitize_textarea_field( $in['note'] ?? '' ) );
+		if ( '' === $note ) {
+			return new WP_Error( 'note', __( 'Enter the reason for overriding the fulfilment status.', 'btali-dealer-distribution' ) );
+		}
+		$res = Btali_DD_Order_Manager::admin_set_status( absint( $in['order_id'] ?? 0 ), sanitize_key( $in['status'] ?? '' ), $note );
 		return is_wp_error( $res ) ? $res : __( 'Fulfilment status updated.', 'btali-dealer-distribution' );
 	}
 
@@ -571,8 +575,11 @@ class Btali_DD_Admin_Actions {
 		$s     = $in['s'] ?? array();
 		$old   = Btali_DD_Settings::all();
 		$new   = array();
+		// Fields missing from the request are left unchanged (each checkbox is preceded by a hidden "0").
 		foreach ( $types['bool'] as $k ) {
-			$new[ $k ] = empty( $s[ $k ] ) ? 0 : 1;
+			if ( array_key_exists( $k, $s ) ) {
+				$new[ $k ] = empty( $s[ $k ] ) ? 0 : 1;
+			}
 		}
 		foreach ( $types['int'] as $k => $range ) {
 			if ( isset( $s[ $k ] ) && '' !== $s[ $k ] ) {
@@ -589,13 +596,17 @@ class Btali_DD_Admin_Actions {
 				$new[ $k ] = $s[ $k ];
 			}
 		}
-		$email = sanitize_email( $s['admin_notification_email'] ?? '' );
-		$new['admin_notification_email'] = is_email( $email ) ? $email : '';
-		$key_id                          = sanitize_text_field( $s['razorpay_key_id'] ?? '' );
-		if ( '' !== $key_id && ! preg_match( '/^rzp_(test|live)_[A-Za-z0-9]+$/', $key_id ) ) {
-			return new WP_Error( 'key', __( 'Razorpay Key ID should look like rzp_test_… or rzp_live_….', 'btali-dealer-distribution' ) );
+		if ( isset( $s['admin_notification_email'] ) ) {
+			$email                           = sanitize_email( $s['admin_notification_email'] );
+			$new['admin_notification_email'] = is_email( $email ) ? $email : '';
 		}
-		$new['razorpay_key_id'] = $key_id;
+		if ( isset( $s['razorpay_key_id'] ) ) {
+			$key_id = sanitize_text_field( $s['razorpay_key_id'] );
+			if ( '' !== $key_id && ! preg_match( '/^rzp_(test|live)_[A-Za-z0-9]+$/', $key_id ) ) {
+				return new WP_Error( 'key', __( 'Razorpay Key ID should look like rzp_test_… or rzp_live_….', 'btali-dealer-distribution' ) );
+			}
+			$new['razorpay_key_id'] = $key_id;
+		}
 		foreach ( $types['secret'] as $k ) {
 			$v = trim( (string) ( $s[ $k ] ?? '' ) );
 			if ( ! empty( $s[ $k . '_clear' ] ) ) {
@@ -604,9 +615,11 @@ class Btali_DD_Admin_Actions {
 				$new[ $k ] = sanitize_text_field( $v );
 			}
 		}
-		$events                 = array_keys( Btali_DD_Notifications::events() );
-		$enabled                = array_map( 'sanitize_key', (array) ( $s['enabled_events'] ?? array() ) );
-		$new['disabled_events'] = array_values( array_diff( $events, $enabled ) );
+		if ( ! empty( $s['_events_present'] ) ) {
+			$events                 = array_keys( Btali_DD_Notifications::events() );
+			$enabled                = array_map( 'sanitize_key', (array) ( $s['enabled_events'] ?? array() ) );
+			$new['disabled_events'] = array_values( array_diff( $events, $enabled ) );
+		}
 
 		// Safety: Route cannot be enabled without Razorpay being enabled and keys present.
 		$merged = array_merge( $old, $new );

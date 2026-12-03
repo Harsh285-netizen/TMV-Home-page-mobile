@@ -288,13 +288,14 @@ class Btali_DD_Cart_Validation {
 	 * Store API (blocks) add-to-cart.
 	 *
 	 * @param WC_Product      $product Product.
-	 * @param WP_REST_Request $request Request.
+	 * @param array|WP_REST_Request $request Add-to-cart request data (an array in current WooCommerce).
 	 * @throws \Automattic\WooCommerce\StoreApi\Exceptions\RouteException When blocked.
 	 */
 	public static function store_api_validate_add_to_cart( $product, $request ) {
+		$qty          = is_array( $request ) ? (int) ( $request['quantity'] ?? 1 ) : (int) $request->get_param( 'quantity' );
 		$variation_id = $product->is_type( 'variation' ) ? $product->get_id() : 0;
 		$parent_id    = $product->is_type( 'variation' ) ? $product->get_parent_id() : $product->get_id();
-		$res          = self::check_add( $parent_id, $variation_id, (int) $request->get_param( 'quantity' ) );
+		$res          = self::check_add( $parent_id, $variation_id, max( 1, $qty ) );
 		if ( is_wp_error( $res ) ) {
 			throw new \Automattic\WooCommerce\StoreApi\Exceptions\RouteException( 'btali_' . esc_attr( $res->get_error_code() ), wp_strip_all_tags( $res->get_error_message() ), 400 );
 		}

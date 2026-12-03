@@ -1,0 +1,48 @@
+/* Btali Dealer Distribution – admin */
+.btali-dd-admin { --b-brand: #f55023; --b-ok: #18794e; --b-warn: #9a5b00; --b-err: #b42318; --b-info: #1d5fbf; }
+.btali-dd-admin h2 { margin-top: 28px; }
+.btali-title-action { margin-left: 4px; }
+.btali-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; margin: 16px 0; }
+.btali-card { display: flex; flex-direction: column; gap: 4px; background: #fff; border: 1px solid #dcdcde; border-left: 4px solid #dcdcde; border-radius: 4px; padding: 12px 14px; text-decoration: none; color: #1d2327; }
+a.btali-card:hover { border-color: var(--b-brand); color: #1d2327; }
+.btali-card--warn { border-left-color: #dba617; }
+.btali-card--err { border-left-color: var(--b-err); }
+.btali-card__label { color: #50575e; font-size: 12px; }
+.btali-card__value { font-size: 22px; font-weight: 600; }
+.btali-card__value--sm { font-size: 15px; }
+.btali-status-strip { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; }
+.btali-status-strip a { text-decoration: none; }
+.btali-badge { display: inline-block; padding: 1px 8px; border-radius: 10px; font-size: 11px; font-weight: 600; line-height: 18px; background: #f0f0f1; color: #3c434a; white-space: nowrap; vertical-align: middle; }
+.btali-badge--test { background: #ede9fe; color: #5b21b6; }
+.btali-badge--new, .btali-badge--awaiting_acceptance { background: #fff1eb; color: #c2410c; }
+.btali-badge--accepted, .btali-badge--processing, .btali-badge--invoice_uploaded, .btali-badge--ready_for_dispatch { background: #e8f0fc; color: var(--b-info); }
+.btali-badge--dispatched { background: #e0f2fe; color: #075985; }
+.btali-badge--delivered, .btali-badge--pay-paid, .btali-badge--dealer-active, .btali-badge--stock-in_stock, .btali-badge--ticket-answered { background: #e7f6ee; color: var(--b-ok); }
+.btali-badge--cancelled, .btali-badge--pay-failed, .btali-badge--dealer-suspended, .btali-badge--stock-out_of_stock { background: #fdecea; color: var(--b-err); }
+.btali-badge--stock_issue, .btali-badge--admin_intervention, .btali-badge--pay-pending, .btali-badge--dealer-pending, .btali-badge--stock-limited, .btali-badge--ticket-open { background: #fff6e0; color: var(--b-warn); }
+.btali-badge--pay-test { background: #ede9fe; color: #5b21b6; }
+.btali-filters { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 12px 0; }
+.btali-filters input[type="search"] { min-width: 240px; }
+.btali-inline { display: inline-flex; gap: 4px; align-items: center; margin: 0; }
+.btali-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); gap: 16px; align-items: start; }
+.btali-box { background: #fff; border: 1px solid #dcdcde; border-radius: 4px; padding: 4px 16px 12px; margin: 12px 0; }
+.btali-box h2, .btali-box h3 { margin-top: 12px; }
+.btali-table td { vertical-align: middle; }
+.btali-row-warn td { background: #fff8e5 !important; }
+.btali-row-muted td { color: #8c8f94; }
+.btali-kv th { width: 200px; text-align: left; }
+.btali-details { position: relative; }
+.btali-details summary { list-style: none; cursor: pointer; }
+.btali-details summary::-webkit-details-marker { display: none; }
+.btali-pop { position: absolute; right: 0; z-index: 20; width: 300px; background: #fff; border: 1px solid #c3c4c7; box-shadow: 0 6px 20px rgba(0, 0, 0, .15); border-radius: 4px; padding: 4px 12px; }
+.btali-multi { min-width: 420px; max-width: 100%; }
+.btali-upper { text-transform: uppercase; }
+.btali-check { display: inline-block; margin: 2px 0; }
+.btali-json { word-break: break-all; }
+.btali-muted { color: #8c8f94; }
+.btali-tabs { margin-bottom: 12px; }
+@media (max-width: 782px) {
+	.btali-cols { grid-template-columns: 1fr; }
+	.btali-multi, .btali-filters input[type="search"] { min-width: 0; width: 100%; }
+	.btali-pop { position: static; width: auto; }
+}

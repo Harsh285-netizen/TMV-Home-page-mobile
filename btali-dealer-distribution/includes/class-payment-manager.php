@@ -162,8 +162,11 @@ class Btali_DD_Payment_Manager {
 			return true;
 		}
 		if ( $alloc->is_test ) {
-			// A real, verified payment on an order created in test mode: record it but flag for review.
-			Btali_DD_Order_Manager::set_fulfilment_status( $order_id, 'admin_intervention', __( 'Verified payment received for an order created in test mode — please review.', 'btali-dealer-distribution' ) );
+			// Test orders are never marked paid. A verified payment against one stays in the transaction ledger and is flagged for review.
+			if ( 'admin_intervention' !== $alloc->fulfilment_status ) {
+				Btali_DD_Order_Manager::set_fulfilment_status( $order_id, 'admin_intervention', __( 'A verified payment was received for an order created in test mode. The order was NOT marked paid; please review and refund or recreate it as a real order.', 'btali-dealer-distribution' ) );
+			}
+			return new WP_Error( 'test_order', __( 'Test orders can never be marked as paid.', 'btali-dealer-distribution' ) );
 		}
 		self::set_payment_status( $order_id, 'paid' );
 		$commit = Btali_DD_Stock_Reservation::commit_order( $order_id, 'payment:' . $source );
@@ -174,6 +177,18 @@ class Btali_DD_Payment_Manager {
 			self::schedule_transfers( $order_id );
 		}
 		return true;
+	}
+
+	/**
+	 * Does the order already have a verified, captured payment in the ledger?
+	 *
+	 * @param int $order_id Order.
+	 * @return bool
+	 */
+	public static function has_captured_payment( $order_id ) {
+		global $wpdb;
+		$t = Btali_DD_Database::table( 'payment_transactions' );
+		return (bool) $wpdb->get_var( $wpdb->prepare( "SELECT 1 FROM {$t} WHERE order_id = %d AND type = 'payment' AND status = 'captured' AND verified = 1 LIMIT 1", $order_id ) ); // phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared
 	}
 
 	/**
@@ -191,6 +206,11 @@ class Btali_DD_Payment_Manager {
 		 */
 		$offline = apply_filters( 'btali_dd_unverified_gateways', array( 'cod', 'cheque', 'bacs' ) );
 		if ( in_array( $order->get_payment_method(), $offline, true ) && ! $order->get_meta( '_btali_manual_payment_ref' ) ) {
+			return;
+		}
+		// Already recorded by a webhook or a manual confirmation (which then calls payment_complete()): never count twice.
+		if ( self::has_captured_payment( $order_id ) ) {
+			self::mark_paid( $order_id, 'gateway:' . $order->get_payment_method() );
 			return;
 		}
 		self::record_transaction(

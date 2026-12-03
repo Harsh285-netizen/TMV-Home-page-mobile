@@ -22,7 +22,6 @@ class Btali_DD_Permissions {
 	public static function init() {
 		add_action( 'admin_init', array( __CLASS__, 'block_wp_admin_for_dealers' ), 1 );
 		add_filter( 'show_admin_bar', array( __CLASS__, 'hide_admin_bar_for_dealers' ) );
-		add_filter( 'woocommerce_prevent_admin_access', array( __CLASS__, 'woo_prevent_admin_access' ) );
 		add_filter( 'login_redirect', array( __CLASS__, 'login_redirect' ), 20, 3 );
 	}
 
@@ -121,16 +120,6 @@ class Btali_DD_Permissions {
 			return false;
 		}
 		return $show;
-	}
-
-	/**
-	 * WooCommerce's own admin-access guard should also apply to dealers.
-	 *
-	 * @param bool $prevent Prevent.
-	 * @return bool
-	 */
-	public static function woo_prevent_admin_access( $prevent ) {
-		return self::is_dealer_user() && ! current_user_can( 'edit_posts' ) ? true : $prevent;
 	}
 
 	/**

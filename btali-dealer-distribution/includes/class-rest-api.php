@@ -147,17 +147,18 @@ class Btali_DD_Rest_Api {
 	}
 
 	/**
-	 * Simple per-IP throttle against PIN enumeration.
+	 * Per-IP throttle against PIN enumeration (fixed one-minute windows). The default is generous because
+	 * many mobile customers in India share carrier-grade NAT addresses.
 	 *
 	 * @return bool True if allowed.
 	 */
 	private static function throttle() {
-		$key   = 'btali_dd_pin_rl_' . md5( Btali_DD_Utils::client_ip() );
+		$key   = 'btali_dd_pin_rl_' . md5( Btali_DD_Utils::client_ip() ) . '_' . (int) floor( time() / MINUTE_IN_SECONDS );
 		$count = (int) get_transient( $key );
-		if ( $count >= (int) apply_filters( 'btali_dd_pincode_rate_limit', 30 ) ) {
+		if ( $count >= (int) apply_filters( 'btali_dd_pincode_rate_limit', 60 ) ) {
 			return false;
 		}
-		set_transient( $key, $count + 1, MINUTE_IN_SECONDS );
+		set_transient( $key, $count + 1, 2 * MINUTE_IN_SECONDS );
 		return true;
 	}
 

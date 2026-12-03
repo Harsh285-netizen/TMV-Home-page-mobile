@@ -320,6 +320,10 @@ class Btali_DD_Razorpay_Route implements Btali_DD_Payment_Provider {
 				);
 				$order->update_meta_data( '_btali_razorpay_payment_id', (string) ( $payment['id'] ?? '' ) );
 				$order->save();
+				if ( Btali_DD_Order_Allocation::get( $order->get_id(), true )->is_test ) {
+					Btali_DD_Payment_Manager::mark_paid( $order->get_id(), 'razorpay_webhook' ); // Flags for review; never marks a test order paid.
+					return true;
+				}
 				if ( ! $order->is_paid() ) {
 					$order->payment_complete( (string) ( $payment['id'] ?? '' ) );
 				}

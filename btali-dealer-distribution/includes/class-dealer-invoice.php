@@ -61,6 +61,44 @@ class Btali_DD_Dealer_Invoice {
 	}
 
 	/**
+	 * Is the private directory reachable over HTTP? Writes a probe file and requests it (cached 12 h).
+	 * Servers that ignore .htaccess (e.g. nginx without a deny rule) fail this check.
+	 *
+	 * @param bool $force Skip the cache.
+	 * @return string protected|exposed|unknown|custom
+	 */
+	public static function public_access_status( $force = false ) {
+		if ( defined( 'BTALI_DD_PRIVATE_DIR' ) ) {
+			$uploads = wp_upload_dir( null, false );
+			if ( 0 !== strpos( wp_normalize_path( BTALI_DD_PRIVATE_DIR ), wp_normalize_path( ABSPATH ) ) && 0 !== strpos( wp_normalize_path( BTALI_DD_PRIVATE_DIR ), wp_normalize_path( $uploads['basedir'] ) ) ) {
+				return 'custom';
+			}
+		}
+		$cached = get_transient( 'btali_dd_private_probe' );
+		if ( ! $force && $cached ) {
+			return $cached;
+		}
+		if ( ! self::ensure_private_dir() ) {
+			return 'unknown';
+		}
+		$name = 'probe-' . wp_generate_password( 12, false ) . '.txt';
+		$path = self::private_dir() . $name;
+		file_put_contents( $path, 'btali-probe' ); // phpcs:ignore WordPress.WP.AlternativeFunctions.file_system_operations_file_put_contents
+		$uploads = wp_upload_dir( null, false );
+		$url     = str_replace( wp_normalize_path( $uploads['basedir'] ), $uploads['baseurl'], wp_normalize_path( $path ) );
+		$status  = 'unknown';
+		if ( 0 === strpos( $url, 'http' ) ) {
+			$res = wp_remote_get( $url, array( 'timeout' => 5, 'sslverify' => false, 'redirection' => 0 ) );
+			if ( ! is_wp_error( $res ) ) {
+				$status = ( 200 === (int) wp_remote_retrieve_response_code( $res ) && false !== strpos( wp_remote_retrieve_body( $res ), 'btali-probe' ) ) ? 'exposed' : 'protected';
+			}
+		}
+		wp_delete_file( $path );
+		set_transient( 'btali_dd_private_probe', $status, 12 * HOUR_IN_SECONDS );
+		return $status;
+	}
+
+	/**
 	 * Current invoice for an order.
 	 *
 	 * @param int $order_id Order.

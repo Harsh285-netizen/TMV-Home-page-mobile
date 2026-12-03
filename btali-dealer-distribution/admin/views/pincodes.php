@@ -45,8 +45,7 @@ $check     = Btali_DD_Utils::normalize_pincode( Btali_DD_Admin_UI::get( 'check' 
 		<form method="get"><input type="hidden" name="page" value="btali-dd-pincodes"><input name="check" maxlength="6" inputmode="numeric" value="<?php echo esc_attr( $check ); ?>"> <button class="button" type="submit"><?php esc_html_e( 'Check', 'btali-dealer-distribution' ); ?></button></form>
 		<?php
 		if ( $check ) :
-			$d = Btali_DD_Utils::is_valid_pincode( $check ) ? Btali_DD_Pincode_Manager::resolve_dealer( $check ) : 0;
-			$o = $d ? Btali_DD_Dealer_Manager::get( $d ) : null;
+			$o = Btali_DD_Utils::is_valid_pincode( $check ) ? Btali_DD_Pincode_Manager::resolve_dealer( $check ) : null;
 			?>
 			<p><?php echo $o ? esc_html( sprintf( /* translators: 1: pin 2: dealer */ __( '%1$s is served by %2$s.', 'btali-dealer-distribution' ), $check, $o->business_name ) ) : esc_html( sprintf( /* translators: %s pin */ __( '%s is not serviceable (no active dealer).', 'btali-dealer-distribution' ), $check ) ); ?></p>
 		<?php endif; ?>

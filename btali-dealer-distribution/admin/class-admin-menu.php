@@ -155,6 +155,8 @@ class Btali_DD_Admin_Menu {
 		}
 		if ( ! Btali_DD_Dealer_Invoice::ensure_private_dir() && self::current_page() ) {
 			echo '<div class="notice notice-error"><p>' . esc_html__( 'Dealer Distribution: the private invoice directory is not writable. Dealers cannot upload invoices.', 'btali-dealer-distribution' ) . '</p></div>';
+		} elseif ( self::current_page() && 'exposed' === Btali_DD_Dealer_Invoice::public_access_status() ) {
+			echo '<div class="notice notice-error"><p>' . esc_html__( 'Dealer Distribution: files in the private invoice directory can be opened directly over HTTP (your web server ignores the .htaccess deny rule). Add a deny rule for /wp-content/uploads/btali-private/ to the server configuration, or define BTALI_DD_PRIVATE_DIR in wp-config.php pointing to a folder outside the web root. Invoice file names are random, but do not rely on that alone.', 'btali-dealer-distribution' ) . '</p></div>';
 		}
 	}
 
