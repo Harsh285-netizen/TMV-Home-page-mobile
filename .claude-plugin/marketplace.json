@@ -1,0 +1,7 @@
+{
+  "name": "finomes",
+  "owner": { "name": "Finomes" },
+  "plugins": [
+    { "name": "monthly-social-plan", "source": "./monthly-social-plan", "description": "Monthly Instagram plans for agency clients, with a live approval page." }
+  ]
+}

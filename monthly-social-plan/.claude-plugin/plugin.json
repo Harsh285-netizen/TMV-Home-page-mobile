@@ -1,0 +1,7 @@
+{
+  "name": "monthly-social-plan",
+  "version": "1.0.0",
+  "description": "Plan, write, design, approve and export a month of Instagram posts per client, on a live Monthly Social Plan page. Built for Finomes, Mumbai.",
+  "author": { "name": "Finomes" },
+  "keywords": ["instagram", "social media", "content calendar", "agency"]
+}

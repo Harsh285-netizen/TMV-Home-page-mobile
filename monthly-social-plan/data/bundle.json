@@ -1,0 +1,2189 @@
+{
+  "version": 1,
+  "settings": {
+    "agencyName": "Finomes",
+    "agencyCity": "Mumbai",
+    "userName": "Finomes Team",
+    "defaultClientId": "diya-dusk"
+  },
+  "clients": [
+    {
+      "id": "diya-dusk",
+      "name": "Diya & Dusk",
+      "handle": "@diyaanddusk",
+      "bio": "Hand-poured soy candles from a small studio in Bandra.\nSlow evenings, Indian scents, real makers.\nShips across India 🇮🇳",
+      "followers": 12480,
+      "following": 310,
+      "postsCount": 214,
+      "category": "Home Goods Store",
+      "link": "diyaanddusk.in",
+      "city": "Mumbai",
+      "demo": true,
+      "audience": "Urban women and men aged 24–40 in Mumbai, Pune, Bengaluru and Delhi who buy considered gifts and care about home rituals.",
+      "offer": "Hand-poured soy candles (₹650–₹1,450), gift boxes and seasonal scent drops. Free shipping over ₹1,500.",
+      "competitors": [
+        "Other Indian soy-candle studios",
+        "Large home-fragrance chains"
+      ],
+      "admiredAccounts": [
+        "Slow-living home brands with strong maker stories",
+        "Indian D2C brands that post founder-led reels"
+      ],
+      "brandKit": {
+        "colors": {
+          "primary": "#B4532A",
+          "secondary": "#4F6D5B",
+          "background": "#F2E8DA",
+          "text": "#2E2A24",
+          "accent": "#E9B44C"
+        },
+        "fonts": {
+          "heading": "DM Serif Display",
+          "body": "Work Sans"
+        },
+        "logo": "",
+        "voice": "Warm, unhurried and a little poetic. Speaks like a friend who lights a candle at dusk. Mumbai-rooted, never salesy. Short sentences. One emoji at most.",
+        "dos": [
+          "Name the maker who poured the batch",
+          "Describe scent through Indian memories (chai, monsoon, terrace)",
+          "Give one practical candle-care tip when possible",
+          "Use ₹ prices and Indian dates"
+        ],
+        "donts": [
+          "No ALL CAPS or 'HURRY!!' urgency",
+          "No more than 5 hashtags",
+          "Never claim 'chemical-free' or health benefits",
+          "No stock photos of Western living rooms"
+        ],
+        "hinglish": false
+      },
+      "pillars": [
+        {
+          "name": "Brand story",
+          "targetPercent": 25,
+          "color": "#B4532A"
+        },
+        {
+          "name": "Launch & Sales",
+          "targetPercent": 30,
+          "color": "#E9B44C"
+        },
+        {
+          "name": "Community",
+          "targetPercent": 20,
+          "color": "#4F6D5B"
+        },
+        {
+          "name": "Product",
+          "targetPercent": 25,
+          "color": "#7A5C8E"
+        }
+      ],
+      "postingFrequency": {
+        "postsPerWeek": 4,
+        "bestTimes": [
+          "Tue 19:30",
+          "Thu 19:30",
+          "Sun 11:00",
+          "Sat 18:00"
+        ]
+      },
+      "scheduler": "planoly",
+      "recentPosts": [
+        {
+          "id": "r01",
+          "date": "2026-11-29",
+          "time": "19:30",
+          "format": "carousel",
+          "title": "How to make a candle last 50 hours",
+          "hook": "Your candle should last 50 hours. Most don't. Here's why.",
+          "reach": 18400,
+          "likes": 1120,
+          "saves": 640,
+          "shares": 210,
+          "comments": 48
+        },
+        {
+          "id": "r02",
+          "date": "2026-11-26",
+          "time": "19:30",
+          "format": "reel",
+          "title": "Pouring day, Bandra studio",
+          "hook": "Pouring 200 candles before the Diwali rush",
+          "reach": 31200,
+          "likes": 2340,
+          "saves": 380,
+          "shares": 520,
+          "comments": 96
+        },
+        {
+          "id": "r03",
+          "date": "2026-11-22",
+          "time": "13:00",
+          "format": "single",
+          "title": "Diwali gift boxes sold out",
+          "hook": "Thank you. All 300 boxes are gone.",
+          "reach": 6100,
+          "likes": 610,
+          "saves": 42,
+          "shares": 18,
+          "comments": 64
+        },
+        {
+          "id": "r04",
+          "date": "2026-11-19",
+          "time": "19:30",
+          "format": "carousel",
+          "title": "Scent notes: Monsoon Chai",
+          "hook": "What a Mumbai monsoon smells like, in 4 notes",
+          "reach": 14900,
+          "likes": 980,
+          "saves": 512,
+          "shares": 130,
+          "comments": 37
+        },
+        {
+          "id": "r05",
+          "date": "2026-11-14",
+          "time": "19:30",
+          "format": "reel",
+          "title": "Behind the label: our makers",
+          "hook": "Every candle has a name on the bottom. This is why.",
+          "reach": 27800,
+          "likes": 2010,
+          "saves": 290,
+          "shares": 410,
+          "comments": 121
+        },
+        {
+          "id": "r06",
+          "date": "2026-11-09",
+          "time": "12:00",
+          "format": "single",
+          "title": "Diwali diya lineup",
+          "hook": "Five diyas, five scents, one Diwali",
+          "reach": 9800,
+          "likes": 840,
+          "saves": 88,
+          "shares": 60,
+          "comments": 72
+        },
+        {
+          "id": "r07",
+          "date": "2026-11-03",
+          "time": "19:30",
+          "format": "carousel",
+          "title": "5 ways to style candles for Diwali",
+          "hook": "No rangoli skills? Try these 5 candle setups.",
+          "reach": 22300,
+          "likes": 1460,
+          "saves": 830,
+          "shares": 340,
+          "comments": 59
+        },
+        {
+          "id": "r08",
+          "date": "2026-10-28",
+          "time": "12:00",
+          "format": "single",
+          "title": "Studio cat, Mishti",
+          "hook": "Quality control has four legs",
+          "reach": 7400,
+          "likes": 920,
+          "saves": 36,
+          "shares": 40,
+          "comments": 88
+        },
+        {
+          "id": "r09",
+          "date": "2026-10-22",
+          "time": "19:30",
+          "format": "carousel",
+          "title": "First burn rule, explained",
+          "hook": "The first burn decides your candle's whole life",
+          "reach": 16700,
+          "likes": 1050,
+          "saves": 590,
+          "shares": 170,
+          "comments": 41
+        },
+        {
+          "id": "r10",
+          "date": "2026-10-15",
+          "time": "19:30",
+          "format": "reel",
+          "title": "Wax to jar in 20 seconds",
+          "hook": "Wax to jar in 20 seconds",
+          "reach": 35600,
+          "likes": 2680,
+          "saves": 410,
+          "shares": 610,
+          "comments": 83
+        },
+        {
+          "id": "r11",
+          "date": "2026-10-09",
+          "time": "13:00",
+          "format": "single",
+          "title": "Festive restock is live",
+          "hook": "Restocked: all 9 scents",
+          "reach": 5200,
+          "likes": 470,
+          "saves": 30,
+          "shares": 12,
+          "comments": 22
+        },
+        {
+          "id": "r12",
+          "date": "2026-10-04",
+          "time": "11:00",
+          "format": "carousel",
+          "title": "Meet Rukhsana, our lead pourer",
+          "hook": "Rukhsana has poured 40,000 candles. Meet her.",
+          "reach": 19900,
+          "likes": 1390,
+          "saves": 360,
+          "shares": 220,
+          "comments": 134
+        }
+      ],
+      "insights": [
+        {
+          "text": "Carousels earn the most saves: 586 saves per post on average (5 carousels), against 49 for single images (4 posts).",
+          "source": "Demo data, 4 Oct – 29 Nov 2026"
+        },
+        {
+          "text": "Reels reach the most people: 31,533 average reach (3 reels), about 1.7× the carousel average of 18,440.",
+          "source": "Demo data, 4 Oct – 29 Nov 2026"
+        },
+        {
+          "text": "Maker stories start conversations: the two posts about the makers had the most comments (134 and 121).",
+          "source": "Demo data, 4 Oct – 29 Nov 2026"
+        },
+        {
+          "text": "'Sold out' and 'restock' announcements are the weakest posts: 5,650 average reach and 36 average saves.",
+          "source": "Demo data, 4 Oct – 29 Nov 2026"
+        },
+        {
+          "text": "All 7 posts above 15,000 reach went out at 19:30 (6 posts) or at 11:00 on a Sunday (1). All 4 midday posts (12:00–13:00) stayed under 10,000, but they were all single images, so format explains part of that.",
+          "source": "Demo data, 4 Oct – 29 Nov 2026"
+        }
+      ],
+      "analyzedAt": "2026-12-02",
+      "dataSource": "Demo data (fictional client). Replace by running /analyze-feed with a real export."
+    },
+    {
+      "id": "pao-republic",
+      "name": "Pao Republic",
+      "handle": "@paorepublic",
+      "bio": "Small-batch bakery in Dadar.\nPav, buns and Sunday sourdough.\nOpen 8am–9pm, closed Mondays.",
+      "followers": null,
+      "following": null,
+      "postsCount": null,
+      "category": "Bakery",
+      "link": "paorepublic.in",
+      "city": "Mumbai",
+      "demo": true,
+      "audience": "Dadar and Matunga families, office-goers and weekend food walkers.",
+      "offer": "Fresh pav, buns, sourdough and festive sweets. Pre-orders on WhatsApp.",
+      "competitors": [],
+      "admiredAccounts": [],
+      "brandKit": {
+        "colors": {
+          "primary": "#C2410C",
+          "secondary": "#1E3A5F",
+          "background": "#FFF7E8",
+          "text": "#1F1A14",
+          "accent": "#F2B705"
+        },
+        "fonts": {
+          "heading": "Fraunces",
+          "body": "Inter"
+        },
+        "logo": "",
+        "voice": "Cheerful, neighbourly, a bit cheeky. Bombay slang is welcome.",
+        "dos": [
+          "Show the bakers' hands",
+          "Say what's fresh today"
+        ],
+        "donts": [
+          "No stock photos"
+        ],
+        "hinglish": true
+      },
+      "pillars": [
+        {
+          "name": "Brand story",
+          "targetPercent": 20,
+          "color": "#C2410C"
+        },
+        {
+          "name": "Launch & Sales",
+          "targetPercent": 30,
+          "color": "#F2B705"
+        },
+        {
+          "name": "Community",
+          "targetPercent": 25,
+          "color": "#1E3A5F"
+        },
+        {
+          "name": "Product",
+          "targetPercent": 25,
+          "color": "#6B8E23"
+        }
+      ],
+      "postingFrequency": {
+        "postsPerWeek": 3,
+        "bestTimes": []
+      },
+      "scheduler": "meta",
+      "recentPosts": [],
+      "insights": [],
+      "analyzedAt": null,
+      "dataSource": "No feed data yet. Run /analyze-feed."
+    }
+  ],
+  "plans": [
+    {
+      "id": "diya-dusk--2027-01",
+      "clientId": "diya-dusk",
+      "month": "2027-01",
+      "summary": "January leads with the Til & Gud winter launch (10 Jan), builds around Lohri and Makar Sankranti, and closes with a Republic Day sale (24–26 Jan). 18 posts, 4–5 a week, mostly in your best slots.",
+      "keyDates": [
+        {
+          "date": "2027-01-01",
+          "name": "New Year's Day"
+        },
+        {
+          "date": "2027-01-10",
+          "name": "Til & Gud launch"
+        },
+        {
+          "date": "2027-01-13",
+          "name": "Lohri"
+        },
+        {
+          "date": "2027-01-14",
+          "name": "Makar Sankranti / Pongal"
+        },
+        {
+          "date": "2027-01-24",
+          "name": "Republic Day sale starts"
+        },
+        {
+          "date": "2027-01-26",
+          "name": "Republic Day"
+        }
+      ],
+      "posts": [
+        {
+          "shotList": [],
+          "audio": "",
+          "reelNotes": "",
+          "clips": [],
+          "feedOrder": null,
+          "actual": null,
+          "id": "p-0101",
+          "date": "2027-01-01",
+          "time": "11:00",
+          "format": "single",
+          "pillar": "Brand story",
+          "title": "A quiet first light",
+          "hook": "No resolutions this year. Just one candle, lit on purpose.",
+          "concept": "A calm New Year's Day card: one lit Kesar Dusk candle on a window ledge at sunrise, with a single intention line. Sets the tone for a slower January instead of a sales push on a holiday.",
+          "why": "Holiday posts with a sales angle were your weakest (restock posts averaged 5,650 reach). A mood post at 11:00 on a holiday matches your Sunday 11:00 slot, where carousels and quiet posts did best.",
+          "inspiredBy": "Your own 'Studio cat, Mishti' post (88 comments on a no-sell post)",
+          "slides": [
+            {
+              "order": 1,
+              "image": "",
+              "text": "One candle. Lit on purpose.\nHappy 2027 from all of us at the Bandra studio.",
+              "layout": "single"
+            }
+          ],
+          "caption": "No resolutions this year. Just one candle, lit on purpose. 🕯️\n\nWe're starting 2027 the way we end most days at the studio: window open, chai going cold, and a candle that smells like the first light over Bandra.\n\nWhat's the one thing you want more of this year? Tell us below. We'll read every one.",
+          "hashtags": [
+            "#diyaanddusk",
+            "#slowliving",
+            "#newyearintentions",
+            "#soycandles",
+            "#mumbaistudio"
+          ],
+          "firstComment": "Lit in the photo: Kesar Dusk, 220 g, poured by Rukhsana on 28 Dec.",
+          "checklist": [
+            {
+              "text": "Confirm the scent in the photo is Kesar Dusk",
+              "done": true
+            },
+            {
+              "text": "Approve the intention line",
+              "done": false
+            }
+          ],
+          "status": "approved",
+          "changeRequests": [],
+          "movedFrom": null,
+          "reelStatus": null,
+          "updatedAt": "2026-12-02T11:00:00+05:30"
+        },
+        {
+          "shotList": [],
+          "audio": "",
+          "reelNotes": "",
+          "clips": [],
+          "feedOrder": null,
+          "actual": null,
+          "id": "p-0103",
+          "date": "2027-01-03",
+          "time": "11:00",
+          "format": "carousel",
+          "pillar": "Product",
+          "title": "5 rituals for a slower January",
+          "hook": "January doesn't have to be fast. Try one of these tonight.",
+          "concept": "A save-worthy carousel of five small evening rituals, each paired with a Diya & Dusk scent. Educational first, product second.",
+          "why": "Carousels are your top format for saves (586 average across 5 posts). '5 ways to style candles for Diwali' had 830 saves, your highest, and used the same numbered-list hook.",
+          "inspiredBy": "Your post '5 ways to style candles for Diwali' (3 Nov 2026)",
+          "slides": [
+            {
+              "order": 1,
+              "image": "",
+              "text": "5 rituals for a slower January\nSwipe for tonight's plan →",
+              "layout": "cover"
+            },
+            {
+              "order": 2,
+              "image": "",
+              "text": "1. The 10-minute window\nLight a candle, open a window, no phone. That's it.",
+              "layout": "content"
+            },
+            {
+              "order": 3,
+              "image": "",
+              "text": "2. Chai at dusk\nPair it with Monsoon Chai. Yes, it's a little on the nose.",
+              "layout": "content"
+            },
+            {
+              "order": 4,
+              "image": "",
+              "text": "3. A page before bed\nOne page of a book, not a screen. Sandalwood & Vetiver helps.",
+              "layout": "content"
+            },
+            {
+              "order": 5,
+              "image": "",
+              "text": "Save this for Sunday\nWhich one are you trying first? Tell us in the comments.",
+              "layout": "cta"
+            }
+          ],
+          "caption": "January doesn't have to be fast. Try one of these tonight.\n\n1. The 10-minute window: light a candle, open a window, put the phone in another room.\n2. Chai at dusk: brew it slow, drink it warm.\n3. A page before bed: one page of a book, not a screen.\n4. Fold one thing: a shawl, a letter, the laundry. Small order helps.\n5. Snuff, don't blow: it keeps the smoke out of your room and the wick clean.\n\nSave this for Sunday, and tell us which one you're trying first.",
+          "hashtags": [
+            "#slowliving",
+            "#eveningritual",
+            "#soycandles",
+            "#diyaanddusk",
+            "#homeindia"
+          ],
+          "firstComment": "The scents on slides 3 and 4: Monsoon Chai and Sandalwood & Vetiver. Both 220 g, ₹950.",
+          "checklist": [
+            {
+              "text": "Check all 5 rituals fit the brand voice",
+              "done": false
+            },
+            {
+              "text": "Confirm prices are current (₹950)",
+              "done": false
+            }
+          ],
+          "status": "awaiting",
+          "changeRequests": [],
+          "movedFrom": null,
+          "reelStatus": null,
+          "updatedAt": "2026-12-02T11:00:00+05:30"
+        },
+        {
+          "shotList": [
+            {
+              "clip": 1,
+              "seconds": 3,
+              "shot": "Close-up: wax flakes falling into the melting pot",
+              "onScreenText": "The first pour of 2027",
+              "broll": "Steam rising off the pot"
+            },
+            {
+              "clip": 2,
+              "seconds": 4,
+              "shot": "Overhead: wicks being centred in 40 empty jars",
+              "onScreenText": "40 jars. 40 wicks.",
+              "broll": ""
+            },
+            {
+              "clip": 3,
+              "seconds": 5,
+              "shot": "Side angle: Rukhsana pouring, slow and steady",
+              "onScreenText": "Poured by Rukhsana",
+              "broll": "Hands wiping the spout"
+            },
+            {
+              "clip": 4,
+              "seconds": 4,
+              "shot": "Close-up: writing the maker's name on a jar base",
+              "onScreenText": "Every jar gets a name",
+              "broll": ""
+            },
+            {
+              "clip": 5,
+              "seconds": 6,
+              "shot": "Wide: shelf of 40 cooling jars, window light",
+              "onScreenText": "Ready in 48 hours",
+              "broll": "Fan turning, light shifting"
+            }
+          ],
+          "audio": "Soft acoustic or ambient instrumental, trending in the Reels audio library that week (calm, under 90 BPM). Keep pouring sounds at 30% underneath.",
+          "reelNotes": "",
+          "clips": [],
+          "feedOrder": null,
+          "actual": null,
+          "id": "p-0105",
+          "date": "2027-01-05",
+          "time": "19:30",
+          "format": "reel",
+          "pillar": "Brand story",
+          "title": "Pouring the first batch of 2027",
+          "hook": "The first 40 candles of 2027, poured in one evening.",
+          "concept": "A founder-led reel of the first pour of the year: melting, pouring, wicks centred, the maker's name written on each base. Ends on the shelf of 40 cooling jars.",
+          "why": "Process reels are your best reach: 'Wax to jar in 20 seconds' reached 35,600, and 'Pouring day' reached 31,200, both posted at 19:30.",
+          "inspiredBy": "Your reel 'Wax to jar in 20 seconds' (15 Oct 2026)",
+          "slides": [
+            {
+              "order": 1,
+              "image": "",
+              "text": "The first pour of 2027\n40 candles, one evening",
+              "layout": "reelcover"
+            }
+          ],
+          "caption": "The first 40 candles of 2027, poured in one evening. 🕯️\n\nRukhsana poured every one of them. Her name is on the bottom of each jar, because a candle should come from a person, not a factory line.\n\nThey cure for 48 hours, then they're yours. Which scent should we pour next?",
+          "hashtags": [
+            "#handpoured",
+            "#soycandles",
+            "#makersofindia",
+            "#diyaanddusk",
+            "#behindthescenes"
+          ],
+          "firstComment": "This batch: Kesar Dusk and Sandalwood & Vetiver. Back in stock on 8 Jan.",
+          "checklist": [
+            {
+              "text": "Confirm Rukhsana is happy to be filmed",
+              "done": false
+            },
+            {
+              "text": "Pick trending audio in the Instagram app",
+              "done": false
+            },
+            {
+              "text": "Film it or send clips by 3 Jan",
+              "done": false
+            }
+          ],
+          "status": "approved",
+          "changeRequests": [],
+          "movedFrom": null,
+          "reelStatus": "filmed",
+          "updatedAt": "2026-12-02T11:00:00+05:30"
+        },
+        {
+          "shotList": [],
+          "audio": "",
+          "reelNotes": "",
+          "clips": [],
+          "feedOrder": null,
+          "actual": null,
+          "id": "p-0107",
+          "date": "2027-01-07",
+          "time": "19:30",
+          "format": "carousel",
+          "pillar": "Launch & Sales",
+          "title": "Something warm is coming",
+          "hook": "We've been testing this scent since Diwali. It's almost ready.",
+          "concept": "Teaser carousel for the Til & Gud winter candle: three scent clues (sesame, jaggery, smoke) with close-up textures, without showing the jar. Last slide sets the launch date.",
+          "why": "Your scent-notes carousel 'Monsoon Chai' had 512 saves. A teaser builds a reason to come back on launch day; carousels keep people on the post longest.",
+          "inspiredBy": "Your carousel 'Scent notes: Monsoon Chai' (19 Nov 2026)",
+          "slides": [
+            {
+              "order": 1,
+              "image": "",
+              "text": "Something warm is coming\nThree clues. Can you guess?",
+              "layout": "cover"
+            },
+            {
+              "order": 2,
+              "image": "",
+              "text": "Clue 1: toasted sesame\nNutty, warm, a little smoky.",
+              "layout": "content"
+            },
+            {
+              "order": 3,
+              "image": "",
+              "text": "Clue 2: melted jaggery\nThe smell of a Sankranti kitchen.",
+              "layout": "content"
+            },
+            {
+              "order": 4,
+              "image": "",
+              "text": "Drops Sunday, 10 Jan\nTurn on post notifications so you don't miss it.",
+              "layout": "cta"
+            }
+          ],
+          "caption": "We've been testing this scent since Diwali. It's almost ready.\n\nThree clues: toasted sesame, melted jaggery, and a little bonfire smoke.\n\nIf you grew up with Sankranti, you already know. Guess the name in the comments. The first right answer gets the first jar, on us.\n\nDrops Sunday, 10 January.",
+          "hashtags": [
+            "#newlaunch",
+            "#wintercandles",
+            "#makarsankranti",
+            "#soycandles",
+            "#diyaanddusk"
+          ],
+          "firstComment": "Guess the name below 👇 (we'll pin the winner on Sunday)",
+          "checklist": [
+            {
+              "text": "Confirm launch date 10 Jan with the studio",
+              "done": false
+            },
+            {
+              "text": "Confirm the giveaway: first right guess gets one jar",
+              "done": false
+            }
+          ],
+          "status": "changes",
+          "changeRequests": [
+            {
+              "note": "Don't give away jaggery yet, it makes the name too easy. Swap clue 2 for 'winter terrace kites'.",
+              "at": "2026-12-02T16:20:00+05:30",
+              "resolved": false,
+              "by": "Client (Ananya)"
+            }
+          ],
+          "movedFrom": null,
+          "reelStatus": null,
+          "updatedAt": "2026-12-02T11:00:00+05:30"
+        },
+        {
+          "shotList": [],
+          "audio": "",
+          "reelNotes": "",
+          "clips": [],
+          "feedOrder": null,
+          "actual": null,
+          "id": "p-0109",
+          "date": "2027-01-09",
+          "time": "18:00",
+          "format": "story",
+          "pillar": "Launch & Sales",
+          "title": "Countdown: Til & Gud drops tomorrow",
+          "hook": "Tomorrow, 11am.",
+          "concept": "Story with Instagram's countdown sticker set to 10 Jan 11:00, over a blurred close-up of the new jar. People who tap 'remind me' get a notification at launch.",
+          "why": "No story data in the export, so this is an assumption: a countdown sticker is the standard way to notify followers at launch time. Check story reach in /month-report.",
+          "inspiredBy": "Standard launch practice (no account data)",
+          "slides": [
+            {
+              "order": 1,
+              "image": "",
+              "text": "Til & Gud\nDrops tomorrow, 11am\n[Add countdown sticker here]",
+              "layout": "story"
+            }
+          ],
+          "caption": "Story text: Til & Gud drops tomorrow at 11am. Tap the countdown to get a reminder.",
+          "hashtags": [],
+          "firstComment": "",
+          "checklist": [
+            {
+              "text": "Add the countdown sticker in the Instagram app (10 Jan, 11:00)",
+              "done": false
+            },
+            {
+              "text": "Add link sticker to the product page",
+              "done": false
+            }
+          ],
+          "status": "awaiting",
+          "changeRequests": [],
+          "movedFrom": null,
+          "reelStatus": null,
+          "updatedAt": "2026-12-02T11:00:00+05:30"
+        },
+        {
+          "shotList": [
+            {
+              "clip": 1,
+              "seconds": 3,
+              "shot": "Kites against a clear blue sky, handheld",
+              "onScreenText": "Remember this smell?",
+              "broll": "Manja spool turning"
+            },
+            {
+              "clip": 2,
+              "seconds": 3,
+              "shot": "Til-gul laddoos on a steel plate, close-up",
+              "onScreenText": "Sesame. Jaggery. Winter sun.",
+              "broll": ""
+            },
+            {
+              "clip": 3,
+              "seconds": 4,
+              "shot": "Hand striking a match and lighting the jar",
+              "onScreenText": "Til & Gud",
+              "broll": ""
+            },
+            {
+              "clip": 4,
+              "seconds": 4,
+              "shot": "Slow push-in on the lit jar, steam from chai behind",
+              "onScreenText": "Our winter candle",
+              "broll": "Chai being poured"
+            },
+            {
+              "clip": 5,
+              "seconds": 4,
+              "shot": "Jar with label facing camera, price card",
+              "onScreenText": "₹1,050 · link in bio",
+              "broll": ""
+            }
+          ],
+          "audio": "An upbeat folk or festive track from the Reels library that is trending in India that week. Avoid film songs that may be muted for business accounts.",
+          "reelNotes": "",
+          "clips": [],
+          "feedOrder": null,
+          "actual": null,
+          "id": "p-0110",
+          "date": "2027-01-10",
+          "time": "11:00",
+          "format": "reel",
+          "pillar": "Launch & Sales",
+          "title": "Til & Gud is here",
+          "hook": "Sankranti, poured into a jar.",
+          "concept": "Launch reel: kites over a Dadar terrace cut to the jar being lit, til-gul laddoos beside it. Ends on price and link in bio.",
+          "why": "Reels average 31,533 reach, your widest format, and Sunday 11:00 is one of your best slots. Launch posts need reach more than saves.",
+          "inspiredBy": "Your reel 'Pouring day, Bandra studio' (26 Nov 2026)",
+          "slides": [
+            {
+              "order": 1,
+              "image": "",
+              "text": "Til & Gud\nSankranti, poured into a jar",
+              "layout": "reelcover"
+            }
+          ],
+          "caption": "Sankranti, poured into a jar. 🪁\n\nTil & Gud is our winter candle: toasted sesame, melted jaggery and a little bonfire smoke. It smells like terrace afternoons and laddoos that are too sticky to share.\n\n220 g · 45-hour burn · ₹1,050\nLink in bio. The first batch is 150 jars.",
+          "hashtags": [
+            "#makarsankranti",
+            "#tilgul",
+            "#newlaunch",
+            "#soycandles",
+            "#diyaanddusk"
+          ],
+          "firstComment": "Congratulations to the winner of Thursday's guessing game! DM us your address 💛",
+          "checklist": [
+            {
+              "text": "Confirm launch price ₹1,050",
+              "done": false
+            },
+            {
+              "text": "Confirm batch size (150 jars)",
+              "done": false
+            },
+            {
+              "text": "Pick trending audio in the Instagram app",
+              "done": false
+            },
+            {
+              "text": "Film it or send clips by 6 Jan",
+              "done": false
+            }
+          ],
+          "status": "awaiting",
+          "changeRequests": [],
+          "movedFrom": null,
+          "reelStatus": "to film",
+          "updatedAt": "2026-12-02T11:00:00+05:30"
+        },
+        {
+          "shotList": [],
+          "audio": "",
+          "reelNotes": "",
+          "clips": [],
+          "feedOrder": null,
+          "actual": null,
+          "id": "p-0112",
+          "date": "2027-01-12",
+          "time": "19:30",
+          "format": "carousel",
+          "pillar": "Product",
+          "title": "What's inside Til & Gud",
+          "hook": "Three notes, one memory. Here's how we built this scent.",
+          "concept": "Scent-pyramid carousel: top, heart and base notes, each with the memory it comes from, plus burn facts. Repeats the format of your best scent-notes post.",
+          "why": "'Scent notes: Monsoon Chai' had 512 saves. Launch week is when people decide, so a detailed carousel two days after launch answers questions before they're asked.",
+          "inspiredBy": "Your carousel 'Scent notes: Monsoon Chai' (19 Nov 2026)",
+          "slides": [
+            {
+              "order": 1,
+              "image": "",
+              "text": "What's inside Til & Gud\nThree notes, one memory",
+              "layout": "cover"
+            },
+            {
+              "order": 2,
+              "image": "",
+              "text": "Top: toasted sesame\nThe first thing you'll notice. Nutty and warm.",
+              "layout": "content"
+            },
+            {
+              "order": 3,
+              "image": "",
+              "text": "Heart: jaggery & cardamom\nSweet, but not sugary. Like a laddoo cooling on the plate.",
+              "layout": "content"
+            },
+            {
+              "order": 4,
+              "image": "",
+              "text": "Base: bonfire smoke\nVery soft. A Lohri night, remembered from far away.",
+              "layout": "content"
+            },
+            {
+              "order": 5,
+              "image": "",
+              "text": "220 g · 45-hour burn · ₹1,050\nSave this and tell us which note you'd love more of.",
+              "layout": "cta"
+            }
+          ],
+          "caption": "Three notes, one memory. Here's how we built Til & Gud.\n\nTop: toasted sesame.\nHeart: jaggery and a little cardamom.\nBase: soft bonfire smoke.\n\nWe tried 11 versions. Version 7 smelled like burnt sugar. Version 11 smelled like home.\n\nWhich note would you want more of? We read every comment.",
+          "hashtags": [
+            "#scentnotes",
+            "#soycandles",
+            "#wintercandles",
+            "#diyaanddusk",
+            "#homefragrance"
+          ],
+          "firstComment": "Burn tip: first burn for at least 2 hours, so the whole top melts edge to edge.",
+          "checklist": [
+            {
+              "text": "Confirm '11 versions' with the founder",
+              "done": false
+            },
+            {
+              "text": "Confirm the note list with the perfumer",
+              "done": false
+            }
+          ],
+          "status": "awaiting",
+          "changeRequests": [],
+          "movedFrom": null,
+          "reelStatus": null,
+          "updatedAt": "2026-12-02T11:00:00+05:30"
+        },
+        {
+          "shotList": [],
+          "audio": "",
+          "reelNotes": "",
+          "clips": [],
+          "feedOrder": null,
+          "actual": null,
+          "id": "p-0113",
+          "date": "2027-01-13",
+          "time": "18:30",
+          "format": "single",
+          "pillar": "Community",
+          "title": "Lohri: share your bonfire",
+          "hook": "Happy Lohri! Show us your bonfire.",
+          "concept": "A festive single image with a clear prompt: post your Lohri bonfire to stories and tag us. Reshares feed the 19 Jan community reel.",
+          "why": "Your no-sell community posts get many comments ('Studio cat, Mishti' had 88). This also collects UGC for the 19 Jan reel.",
+          "inspiredBy": "Your post 'Studio cat, Mishti' (28 Oct 2026)",
+          "slides": [
+            {
+              "order": 1,
+              "image": "",
+              "text": "Happy Lohri\nShow us your bonfire. Tag @diyaanddusk and we'll reshare.",
+              "layout": "single"
+            }
+          ],
+          "caption": "Happy Lohri from the studio! 🔥\n\nTonight, show us your bonfire, your rewri plate or your gajak stash. Tag @diyaanddusk in your story and we'll reshare our favourites.\n\nA few of them might end up in next week's reel 👀",
+          "hashtags": [
+            "#lohri",
+            "#happylohri",
+            "#diyaanddusk",
+            "#festivesofindia",
+            "#communitylove"
+          ],
+          "firstComment": "Lohri di lakh lakh vadhaiyan to everyone celebrating 💛",
+          "checklist": [
+            {
+              "text": "Confirm someone will reshare stories on 13–14 Jan",
+              "done": false
+            }
+          ],
+          "status": "awaiting",
+          "changeRequests": [],
+          "movedFrom": null,
+          "reelStatus": null,
+          "updatedAt": "2026-12-02T11:00:00+05:30"
+        },
+        {
+          "shotList": [],
+          "audio": "",
+          "reelNotes": "",
+          "clips": [],
+          "feedOrder": null,
+          "actual": null,
+          "id": "p-0114",
+          "date": "2027-01-14",
+          "time": "10:00",
+          "format": "carousel",
+          "pillar": "Brand story",
+          "title": "Sankranti at Aaji's terrace",
+          "hook": "Every scent we make starts with a memory. This one is my grandmother's.",
+          "concept": "Founder story carousel: an old family photo of a terrace, a handwritten til-gul recipe and the line 'tilgul ghya, goad goad bola'. Connects the launch to a real memory.",
+          "why": "Personal maker stories got your most comments (134 and 121). Posting on Sankranti morning at 10:00 catches people before the terrace and kite hours.",
+          "inspiredBy": "Your carousel 'Meet Rukhsana, our lead pourer' (4 Oct 2026)",
+          "slides": [
+            {
+              "order": 1,
+              "image": "",
+              "text": "Sankranti at Aaji's terrace\nWhere Til & Gud really started",
+              "layout": "cover"
+            },
+            {
+              "order": 2,
+              "image": "",
+              "text": "Dadar, 1998\nKites, a radio, and a steel plate of til-gul.",
+              "layout": "content"
+            },
+            {
+              "order": 3,
+              "image": "",
+              "text": "Her recipe, in her handwriting\nTil, gud, a pinch of elaichi. Nothing else.",
+              "layout": "content"
+            },
+            {
+              "order": 4,
+              "image": "",
+              "text": "Tilgul ghya, goad goad bola\nHappy Makar Sankranti from our family to yours.",
+              "layout": "cta"
+            }
+          ],
+          "caption": "Every scent we make starts with a memory. This one is my grandmother's.\n\nAaji spent every Sankranti on the terrace of her Dadar building: kites, a radio playing, and a steel plate of til-gul she wouldn't let anyone touch until noon.\n\nTil & Gud is our way of keeping that afternoon. Tilgul ghya, goad goad bola. 🪁\n\nWhat does Sankranti smell like at your home?",
+          "hashtags": [
+            "#makarsankranti",
+            "#tilgulghyagodgodbola",
+            "#founderstory",
+            "#diyaanddusk",
+            "#mumbaimemories"
+          ],
+          "firstComment": "Swipe to slide 3 for Aaji's actual recipe 💛",
+          "checklist": [
+            {
+              "text": "Confirm founder line",
+              "done": false
+            },
+            {
+              "text": "Send the family terrace photo and recipe scan by 10 Jan",
+              "done": false
+            }
+          ],
+          "status": "awaiting",
+          "changeRequests": [],
+          "movedFrom": null,
+          "reelStatus": null,
+          "updatedAt": "2026-12-02T11:00:00+05:30"
+        },
+        {
+          "shotList": [],
+          "audio": "",
+          "reelNotes": "",
+          "clips": [],
+          "feedOrder": null,
+          "actual": null,
+          "id": "p-0117",
+          "date": "2027-01-17",
+          "time": "11:00",
+          "format": "carousel",
+          "pillar": "Product",
+          "title": "Candle care 101: the first burn rule",
+          "hook": "Your new candle's first burn decides how it burns forever.",
+          "concept": "Evergreen care guide aimed at new Til & Gud buyers: first burn, wick trimming, burn time and when to stop. Simple diagrams on each slide.",
+          "why": "Care posts are reliable savers: 'First burn rule, explained' had 590 saves and 'How to make a candle last 50 hours' had 640. Many new buyers arrive after the launch week.",
+          "inspiredBy": "Your carousel 'First burn rule, explained' (22 Oct 2026)",
+          "slides": [
+            {
+              "order": 1,
+              "image": "",
+              "text": "Candle care 101\nThe first burn decides everything",
+              "layout": "cover"
+            },
+            {
+              "order": 2,
+              "image": "",
+              "text": "Burn it edge to edge\nThe first time, burn for 2–3 hours until the top melts fully.",
+              "layout": "content"
+            },
+            {
+              "order": 3,
+              "image": "",
+              "text": "Trim to 5 mm\nBefore every burn. A long wick means smoke and soot.",
+              "layout": "content"
+            },
+            {
+              "order": 4,
+              "image": "",
+              "text": "Max 4 hours at a time\nThen let it rest. Your jar will thank you.",
+              "layout": "content"
+            },
+            {
+              "order": 5,
+              "image": "",
+              "text": "Stop at 1 cm\nLeave the last centimetre of wax. Then reuse the jar.",
+              "layout": "content"
+            },
+            {
+              "order": 6,
+              "image": "",
+              "text": "Save this for your next candle\nAnd send it to the friend who always tunnels theirs.",
+              "layout": "cta"
+            }
+          ],
+          "caption": "Your new candle's first burn decides how it burns forever.\n\n1. First burn: 2–3 hours, until the whole top melts.\n2. Trim the wick to 5 mm before every burn.\n3. Burn for 4 hours max at a time.\n4. Stop when 1 cm of wax is left, then reuse the jar.\n\nSave this, and send it to the friend who always tunnels their candles.",
+          "hashtags": [
+            "#candlecare",
+            "#candletips",
+            "#soycandles",
+            "#diyaanddusk",
+            "#homeindia"
+          ],
+          "firstComment": "Got a tunnelled candle already? Comment 'help' and we'll DM you the fix.",
+          "checklist": [
+            {
+              "text": "Confirm the 4-hour limit matches the label",
+              "done": false
+            }
+          ],
+          "status": "approved",
+          "changeRequests": [],
+          "movedFrom": "2027-01-16",
+          "reelStatus": null,
+          "updatedAt": "2026-12-02T11:00:00+05:30"
+        },
+        {
+          "shotList": [
+            {
+              "clip": 1,
+              "seconds": 2,
+              "shot": "Title card over a close-up of a lit jar",
+              "onScreenText": "Your candle corners",
+              "broll": ""
+            },
+            {
+              "clip": 2,
+              "seconds": 2,
+              "shot": "Follower photo 1, slow zoom",
+              "onScreenText": "@handle 1 · Pune",
+              "broll": ""
+            },
+            {
+              "clip": 3,
+              "seconds": 2,
+              "shot": "Follower photo 2, slow zoom",
+              "onScreenText": "@handle 2 · Bandra",
+              "broll": ""
+            },
+            {
+              "clip": 4,
+              "seconds": 2,
+              "shot": "Follower photo 3, slow zoom",
+              "onScreenText": "@handle 3 · Bengaluru",
+              "broll": ""
+            },
+            {
+              "clip": 5,
+              "seconds": 2,
+              "shot": "Follower photo 4, slow zoom",
+              "onScreenText": "@handle 4 · Delhi",
+              "broll": ""
+            },
+            {
+              "clip": 6,
+              "seconds": 2,
+              "shot": "Follower photo 5, slow zoom",
+              "onScreenText": "@handle 5 · Thane",
+              "broll": ""
+            },
+            {
+              "clip": 7,
+              "seconds": 4,
+              "shot": "Studio team waving, shelf behind",
+              "onScreenText": "Thank you for making space for us",
+              "broll": ""
+            }
+          ],
+          "audio": "Warm, upbeat track with a clear beat every 2 seconds so the photo cuts land on the beat. Choose a trending one in the app.",
+          "reelNotes": "",
+          "clips": [],
+          "feedOrder": null,
+          "actual": null,
+          "id": "p-0119",
+          "date": "2027-01-19",
+          "time": "19:30",
+          "format": "reel",
+          "pillar": "Community",
+          "title": "Your candle corners",
+          "hook": "We asked where you burn your Diya & Dusk. You sent 60 photos.",
+          "concept": "Community montage reel of followers' candle corners (from Lohri reshares and DMs), each with their handle on screen. Ends with a thank-you.",
+          "why": "Reels give you the most shares (513 average). Featuring followers gives them a reason to share it to their own stories.",
+          "inspiredBy": "Your reel 'Behind the label: our makers' (14 Nov 2026)",
+          "slides": [
+            {
+              "order": 1,
+              "image": "",
+              "text": "Your candle corners\nShot by you",
+              "layout": "reelcover"
+            }
+          ],
+          "caption": "We asked where you burn your Diya & Dusk. You sent 60 photos. 🕯️\n\nWindow ledges in Pune, bookshelves in Bengaluru, a bathtub in Bandra (respect).\n\nThank you for making space for us in your homes. Tag us in yours and you might be in the next one.",
+          "hashtags": [
+            "#candlecorner",
+            "#communitylove",
+            "#diyaanddusk",
+            "#homedecorindia",
+            "#soycandles"
+          ],
+          "firstComment": "Featured: (add the 5 handles here once confirmed)",
+          "checklist": [
+            {
+              "text": "Get written OK from each featured follower (DM)",
+              "done": false
+            },
+            {
+              "text": "Collect 5 follower photos by 16 Jan",
+              "done": false
+            },
+            {
+              "text": "Pick trending audio in the Instagram app",
+              "done": false
+            }
+          ],
+          "status": "changes",
+          "changeRequests": [
+            {
+              "note": "We don't have 60 photos yet, we have about 25. Change the number or make it vaguer.",
+              "at": "2026-12-02T16:24:00+05:30",
+              "resolved": false,
+              "by": "Client (Ananya)"
+            }
+          ],
+          "movedFrom": null,
+          "reelStatus": "to film",
+          "updatedAt": "2026-12-02T11:00:00+05:30"
+        },
+        {
+          "shotList": [],
+          "audio": "",
+          "reelNotes": "",
+          "clips": [],
+          "feedOrder": null,
+          "actual": null,
+          "id": "p-0121",
+          "date": "2027-01-21",
+          "time": "19:30",
+          "format": "single",
+          "pillar": "Launch & Sales",
+          "title": "Republic Day edit preview",
+          "hook": "Made in India. Poured in Bandra. Coming 24 Jan.",
+          "concept": "A clean product line-up of three India-inspired scents with a tricolour ribbon, announcing the Republic Day edit and sale dates.",
+          "why": "A short announcement before a sale keeps the sale post from being the first mention. Single images reach less (7,125 average), so the main sale post on 24 Jan is a carousel.",
+          "inspiredBy": "Your post 'Diwali diya lineup' (9 Nov 2026)",
+          "slides": [
+            {
+              "order": 1,
+              "image": "",
+              "text": "The Republic Day edit\nMade in India. Poured in Bandra.\n24–26 January",
+              "layout": "single"
+            }
+          ],
+          "caption": "Made in India. Poured in Bandra. 🇮🇳\n\nOur Republic Day edit lands on 24 January: three scents inspired by three corners of the country.\n\nMonsoon Chai (Mumbai) · Sandalwood & Vetiver (Mysuru) · Til & Gud (Maharashtra)\n\nTurn on notifications. The sale runs 24–26 Jan only.",
+          "hashtags": [
+            "#republicday",
+            "#madeinindia",
+            "#vocalforlocal",
+            "#soycandles",
+            "#diyaanddusk"
+          ],
+          "firstComment": "Which state should we make a candle for next? Tell us 👇",
+          "checklist": [
+            {
+              "text": "Confirm the three scents in the edit",
+              "done": false
+            },
+            {
+              "text": "Confirm sale dates 24–26 Jan",
+              "done": false
+            }
+          ],
+          "status": "awaiting",
+          "changeRequests": [],
+          "movedFrom": null,
+          "reelStatus": null,
+          "updatedAt": "2026-12-02T11:00:00+05:30"
+        },
+        {
+          "shotList": [],
+          "audio": "",
+          "reelNotes": "",
+          "clips": [],
+          "feedOrder": null,
+          "actual": null,
+          "id": "p-0123",
+          "date": "2027-01-23",
+          "time": "12:00",
+          "format": "story",
+          "pillar": "Community",
+          "title": "Poll: which scent next?",
+          "hook": "You choose our next scent.",
+          "concept": "Two-option poll story: 'Mogra Nights' vs 'Filter Kaapi'. The winner gets developed for March.",
+          "why": "No story data in the export, so this is an assumption: polls are a low-effort way to get replies. The result also gives you a content idea for February.",
+          "inspiredBy": "Standard engagement practice (no account data)",
+          "slides": [
+            {
+              "order": 1,
+              "image": "",
+              "text": "You choose our next scent\nMogra Nights or Filter Kaapi?\n[Add poll sticker here]",
+              "layout": "story"
+            }
+          ],
+          "caption": "Story text: You choose our next scent. Mogra Nights or Filter Kaapi? Poll closes Sunday.",
+          "hashtags": [],
+          "firstComment": "",
+          "checklist": [
+            {
+              "text": "Add the poll sticker in the Instagram app",
+              "done": false
+            },
+            {
+              "text": "Confirm both scent names are OK to tease",
+              "done": false
+            }
+          ],
+          "status": "awaiting",
+          "changeRequests": [],
+          "movedFrom": null,
+          "reelStatus": null,
+          "updatedAt": "2026-12-02T11:00:00+05:30"
+        },
+        {
+          "shotList": [],
+          "audio": "",
+          "reelNotes": "",
+          "clips": [],
+          "feedOrder": null,
+          "actual": null,
+          "id": "p-0124",
+          "date": "2027-01-24",
+          "time": "11:00",
+          "format": "carousel",
+          "pillar": "Launch & Sales",
+          "title": "Republic Day sale: 26% off",
+          "hook": "26% off, for 26 January. Three days only.",
+          "concept": "Sale carousel: the offer, the three edit scents with prices before and after, gift-box option, and the end date. Clear and calm, no countdown shouting.",
+          "why": "Carousels hold attention longest and you need price detail. 24 Jan is a Sunday, matching your 11:00 Sunday slot.",
+          "inspiredBy": "Your carousel '5 ways to style candles for Diwali' (3 Nov 2026)",
+          "slides": [
+            {
+              "order": 1,
+              "image": "",
+              "text": "26% off for 26 January\n24–26 Jan only",
+              "layout": "cover"
+            },
+            {
+              "order": 2,
+              "image": "",
+              "text": "Monsoon Chai\n₹950 → ₹703",
+              "layout": "content"
+            },
+            {
+              "order": 3,
+              "image": "",
+              "text": "Sandalwood & Vetiver\n₹950 → ₹703",
+              "layout": "content"
+            },
+            {
+              "order": 4,
+              "image": "",
+              "text": "Code REPUBLIC26 at checkout\nLink in bio. Ends 26 Jan, 11:59 pm.",
+              "layout": "cta"
+            }
+          ],
+          "caption": "26% off, for 26 January. Three days only. 🇮🇳\n\nEverything in the Republic Day edit is 26% off until Tuesday night.\n\nMonsoon Chai · ₹703\nSandalwood & Vetiver · ₹703\nTil & Gud · ₹777\n\nUse REPUBLIC26 at checkout. Link in bio. Ends 26 Jan, 11:59 pm.",
+          "hashtags": [
+            "#republicdaysale",
+            "#madeinindia",
+            "#soycandles",
+            "#diyaanddusk",
+            "#giftideasindia"
+          ],
+          "firstComment": "Free shipping over ₹1,500 still applies after the discount 💛",
+          "checklist": [
+            {
+              "text": "Confirm discount code REPUBLIC26 is live on the website",
+              "done": false
+            },
+            {
+              "text": "Confirm the sale prices",
+              "done": false
+            }
+          ],
+          "status": "awaiting",
+          "changeRequests": [],
+          "movedFrom": null,
+          "reelStatus": null,
+          "updatedAt": "2026-12-02T11:00:00+05:30"
+        },
+        {
+          "shotList": [],
+          "audio": "",
+          "reelNotes": "",
+          "clips": [],
+          "feedOrder": null,
+          "actual": null,
+          "id": "p-0126",
+          "date": "2027-01-26",
+          "time": "09:00",
+          "format": "single",
+          "pillar": "Brand story",
+          "title": "Happy Republic Day",
+          "hook": "Seven makers, three states, one small studio.",
+          "concept": "A team photo of the seven makers in front of the studio shelf, with where each one is from. Celebrates the day through the people, not the sale.",
+          "why": "Your maker posts drive the most comments (134, 121). A people-first post on the holiday itself avoids a third sale post in three days.",
+          "inspiredBy": "Your carousel 'Meet Rukhsana, our lead pourer' (4 Oct 2026)",
+          "slides": [
+            {
+              "order": 1,
+              "image": "",
+              "text": "Happy Republic Day\nSeven makers. Three states. One small studio.",
+              "layout": "single"
+            }
+          ],
+          "caption": "Seven makers, three states, one small studio. 🇮🇳\n\nRukhsana from Malad, Joseph from Mangaluru, Priya from Nashik, and four more who pour, wick and pack every candle you've bought from us.\n\nHappy Republic Day from all of us.",
+          "hashtags": [
+            "#republicday",
+            "#makersofindia",
+            "#teamdiyaanddusk",
+            "#handmadeinindia",
+            "#diyaanddusk"
+          ],
+          "firstComment": "The sale ends tonight at 11:59 pm, link in bio.",
+          "checklist": [
+            {
+              "text": "Confirm all seven makers agree to the photo",
+              "done": false
+            },
+            {
+              "text": "Confirm names and hometowns",
+              "done": false
+            },
+            {
+              "text": "Take the team photo by 20 Jan",
+              "done": false
+            }
+          ],
+          "status": "awaiting",
+          "changeRequests": [],
+          "movedFrom": null,
+          "reelStatus": null,
+          "updatedAt": "2026-12-02T11:00:00+05:30"
+        },
+        {
+          "shotList": [
+            {
+              "clip": 1,
+              "seconds": 3,
+              "shot": "Close-up: black smoke from a tall wick",
+              "onScreenText": "Soot? It's the wick.",
+              "broll": ""
+            },
+            {
+              "clip": 2,
+              "seconds": 4,
+              "shot": "Hand trimming the wick with trimmers",
+              "onScreenText": "Trim to 5 mm",
+              "broll": "Trimmed wick piece dropping on a tray"
+            },
+            {
+              "clip": 3,
+              "seconds": 4,
+              "shot": "Relighting: calm, steady flame",
+              "onScreenText": "Clean flame, clean jar",
+              "broll": ""
+            },
+            {
+              "clip": 4,
+              "seconds": 4,
+              "shot": "Product shot with trimmers beside the jar",
+              "onScreenText": "Do it before every burn",
+              "broll": ""
+            }
+          ],
+          "audio": "A satisfying, crisp ASMR-style track or the original trimming sound with a soft beat. Keep it under 15 seconds.",
+          "reelNotes": "",
+          "clips": [],
+          "feedOrder": null,
+          "actual": null,
+          "id": "p-0128",
+          "date": "2027-01-28",
+          "time": "19:30",
+          "format": "reel",
+          "pillar": "Product",
+          "title": "Wick trimming in 15 seconds",
+          "hook": "The 15-second habit that stops candle soot.",
+          "concept": "Quick how-to reel: a sooty jar, a trim with wick trimmers, then a clean flame. Fast, satisfying, useful.",
+          "why": "It combines your two best performers: care tips (590–640 saves) and short process reels (31,533 average reach).",
+          "inspiredBy": "Your reel 'Wax to jar in 20 seconds' and carousel 'First burn rule, explained'",
+          "slides": [
+            {
+              "order": 1,
+              "image": "",
+              "text": "Wick trimming\nin 15 seconds",
+              "layout": "reelcover"
+            }
+          ],
+          "caption": "The 15-second habit that stops candle soot. ✂️\n\nIf your jar is turning black, your wick is too long. Trim it to 5 mm before every burn. That's it.\n\nNo trimmers? Nail clippers work. Just keep them for candles only.",
+          "hashtags": [
+            "#candletips",
+            "#candlecare",
+            "#lifehacksindia",
+            "#soycandles",
+            "#diyaanddusk"
+          ],
+          "firstComment": "Want our brass wick trimmers? They're ₹450, link in bio.",
+          "checklist": [
+            {
+              "text": "Film it or send clips by 24 Jan",
+              "done": false
+            },
+            {
+              "text": "Confirm trimmer price ₹450",
+              "done": false
+            },
+            {
+              "text": "Pick trending audio in the Instagram app",
+              "done": false
+            }
+          ],
+          "status": "approved",
+          "changeRequests": [],
+          "movedFrom": null,
+          "reelStatus": "editing",
+          "updatedAt": "2026-12-02T11:00:00+05:30"
+        },
+        {
+          "shotList": [],
+          "audio": "",
+          "reelNotes": "",
+          "clips": [],
+          "feedOrder": null,
+          "actual": null,
+          "id": "p-0130",
+          "date": "2027-01-30",
+          "time": "18:00",
+          "format": "carousel",
+          "pillar": "Community",
+          "title": "Meet the makers: Joseph",
+          "hook": "Joseph wicks 600 candles a week. He's never burned himself. He says.",
+          "concept": "Second edition of the maker series: Joseph's day in five frames, from his train in from Mira Road to the last jar packed. Light, funny, human.",
+          "why": "'Meet Rukhsana, our lead pourer' had 134 comments, your most. A recurring maker series turns that into a habit people come back for.",
+          "inspiredBy": "Your carousel 'Meet Rukhsana, our lead pourer' (4 Oct 2026)",
+          "slides": [
+            {
+              "order": 1,
+              "image": "",
+              "text": "Meet the makers: Joseph\n600 wicks a week",
+              "layout": "cover"
+            },
+            {
+              "order": 2,
+              "image": "",
+              "text": "7:40 am\nThe Western line from Mira Road. Headphones in. Konkani songs.",
+              "layout": "content"
+            },
+            {
+              "order": 3,
+              "image": "",
+              "text": "10:00 am\nWicks centred, 40 at a time. He never measures. He's never wrong.",
+              "layout": "content"
+            },
+            {
+              "order": 4,
+              "image": "",
+              "text": "4:30 pm\nChai break. Strong opinions about Monsoon Chai (it's his favourite).",
+              "layout": "content"
+            },
+            {
+              "order": 5,
+              "image": "",
+              "text": "Say hi to Joseph\nAsk him anything in the comments. He'll answer on Monday.",
+              "layout": "cta"
+            }
+          ],
+          "caption": "Joseph wicks 600 candles a week. He's never burned himself. He says. 😄\n\nHe takes the 7:40 from Mira Road, centres 40 wicks at a time without a ruler, and has very strong opinions about which scent is best (Monsoon Chai, obviously).\n\nAsk Joseph anything below. He'll answer every comment on Monday.",
+          "hashtags": [
+            "#meetthemakers",
+            "#makersofindia",
+            "#handpoured",
+            "#diyaanddusk",
+            "#smallbusinessindia"
+          ],
+          "firstComment": "Who should we feature next month? 👇",
+          "checklist": [
+            {
+              "text": "Confirm Joseph's details and that he agrees",
+              "done": false
+            },
+            {
+              "text": "Shoot 5 photos of Joseph's day by 25 Jan",
+              "done": false
+            },
+            {
+              "text": "Schedule time for Joseph to answer comments on 1 Feb",
+              "done": false
+            }
+          ],
+          "status": "awaiting",
+          "changeRequests": [],
+          "movedFrom": null,
+          "reelStatus": null,
+          "updatedAt": "2026-12-02T11:00:00+05:30"
+        },
+        {
+          "shotList": [],
+          "audio": "",
+          "reelNotes": "",
+          "clips": [],
+          "feedOrder": null,
+          "actual": null,
+          "id": "p-0131",
+          "date": "2027-01-31",
+          "time": "11:00",
+          "format": "single",
+          "pillar": "Product",
+          "title": "January, in scents",
+          "hook": "Your most-loved scent this January was…",
+          "concept": "Month-end recap card showing the top-selling scent of January, with a thank-you. The winner is filled in from real sales on 30 Jan.",
+          "why": "Social proof from real sales helps the next month's launch. The scent name is left open until real sales numbers exist, so nothing is invented.",
+          "inspiredBy": "No direct reference; based on the brand's 'Diwali gift boxes sold out' post (64 comments)",
+          "slides": [
+            {
+              "order": 1,
+              "image": "",
+              "text": "January, in scents\nYour favourite: [fill in from sales on 30 Jan]",
+              "layout": "single"
+            }
+          ],
+          "caption": "Your most-loved scent this January was… [fill in from sales on 30 Jan] 💛\n\nThank you for a slow, warm start to the year. February brings something floral. Any guesses?",
+          "hashtags": [
+            "#diyaanddusk",
+            "#soycandles",
+            "#thankyou",
+            "#bestsellers",
+            "#homefragrance"
+          ],
+          "firstComment": "Restocking the top 3 on 3 Feb.",
+          "checklist": [
+            {
+              "text": "Send the January sales numbers by 30 Jan",
+              "done": false
+            },
+            {
+              "text": "Confirm the restock date",
+              "done": false
+            }
+          ],
+          "status": "draft",
+          "changeRequests": [],
+          "movedFrom": null,
+          "reelStatus": null,
+          "updatedAt": "2026-12-02T11:00:00+05:30"
+        }
+      ],
+      "todos": [
+        {
+          "id": "t1",
+          "text": "Pick the story for your Sankranti carousel and send the terrace photo",
+          "due": "2027-01-10",
+          "hint": "Use the 1998 Dadar terrace photo for the Sankranti post.",
+          "postId": "p-0114",
+          "done": false
+        },
+        {
+          "id": "t2",
+          "text": "Film or send clips for the Til & Gud launch reel",
+          "due": "2027-01-06",
+          "hint": "Swap the launch reel for a carousel, we can't film this week.",
+          "postId": "p-0110",
+          "done": false
+        },
+        {
+          "id": "t3",
+          "text": "Collect 5 follower photos (with written OK) for 'Your candle corners'",
+          "due": "2027-01-16",
+          "hint": "Use photos from our last 3 months of tags instead.",
+          "postId": "p-0119",
+          "done": false
+        },
+        {
+          "id": "t4",
+          "text": "Set up the REPUBLIC26 discount code on the website",
+          "due": "2027-01-22",
+          "hint": "Make the Republic Day sale 20% off instead of 26%.",
+          "postId": "p-0124",
+          "done": false
+        },
+        {
+          "id": "t5",
+          "text": "Take the seven-maker team photo",
+          "due": "2027-01-20",
+          "hint": "Use the team photo from the Diwali shoot.",
+          "postId": "p-0126",
+          "done": false
+        },
+        {
+          "id": "t6",
+          "text": "Film 2 short reels: wick trimming and the first pour",
+          "due": "2027-01-24",
+          "hint": "Turn the wick-trimming reel into a carousel.",
+          "postId": "p-0128",
+          "done": false
+        },
+        {
+          "id": "t7",
+          "text": "Send January sales numbers for the month-end recap",
+          "due": "2027-01-30",
+          "hint": "Our top scent this January was Til & Gud.",
+          "postId": "p-0131",
+          "done": false
+        }
+      ],
+      "report": null,
+      "createdAt": "2026-12-02T11:00:00+05:30"
+    },
+    {
+      "id": "diya-dusk--2026-12",
+      "clientId": "diya-dusk",
+      "month": "2026-12",
+      "summary": "December focuses on gifting: a gift guide, delivery deadlines and year-end thank-yous.",
+      "keyDates": [
+        {
+          "date": "2026-12-20",
+          "name": "Last day for Christmas delivery"
+        },
+        {
+          "date": "2026-12-25",
+          "name": "Christmas"
+        },
+        {
+          "date": "2026-12-31",
+          "name": "New Year's Eve"
+        }
+      ],
+      "posts": [
+        {
+          "shotList": [],
+          "audio": "",
+          "reelNotes": "",
+          "clips": [],
+          "feedOrder": null,
+          "actual": null,
+          "id": "p-1201",
+          "date": "2026-12-01",
+          "time": "19:30",
+          "format": "carousel",
+          "pillar": "Launch & Sales",
+          "title": "The winter gift guide",
+          "hook": "Six gifts under ₹1,500 for people who are hard to buy for.",
+          "concept": "Gift-guide carousel sorted by recipient: the host, the reader, the new home, the chai lover, the secret Santa, yourself.",
+          "why": "Your '5 ways to style candles' carousel had 830 saves. Gift guides are saved and sent in December.",
+          "inspiredBy": "Your carousel '5 ways to style candles for Diwali' (3 Nov 2026)",
+          "slides": [
+            {
+              "order": 1,
+              "image": "",
+              "text": "The winter gift guide\nSix gifts under ₹1,500",
+              "layout": "cover"
+            },
+            {
+              "order": 2,
+              "image": "",
+              "text": "For the host\nKesar Dusk, 220 g · ₹950",
+              "layout": "content"
+            },
+            {
+              "order": 3,
+              "image": "",
+              "text": "For the chai lover\nMonsoon Chai, 220 g · ₹950",
+              "layout": "content"
+            },
+            {
+              "order": 4,
+              "image": "",
+              "text": "Gift-wrapped for free\nUntil 20 Dec. Link in bio.",
+              "layout": "cta"
+            }
+          ],
+          "caption": "Six gifts under ₹1,500 for the people who are hard to buy for. 🎁\n\nSave this for when the secret Santa group gets serious. Free gift wrapping until 20 Dec.",
+          "hashtags": [
+            "#giftguide",
+            "#giftideasindia",
+            "#secretsanta",
+            "#soycandles",
+            "#diyaanddusk"
+          ],
+          "firstComment": "Order by 20 Dec for delivery before Christmas in metro cities.",
+          "checklist": [
+            {
+              "text": "Confirm gift-wrap deadline",
+              "done": true
+            }
+          ],
+          "status": "posted",
+          "changeRequests": [],
+          "movedFrom": null,
+          "reelStatus": null,
+          "updatedAt": "2026-11-25T11:00:00+05:30"
+        },
+        {
+          "shotList": [
+            {
+              "clip": 1,
+              "seconds": 4,
+              "shot": "Time-lapse: table covered in boxes",
+              "onScreenText": "300 orders",
+              "broll": ""
+            },
+            {
+              "clip": 2,
+              "seconds": 4,
+              "shot": "Hands tying ribbon",
+              "onScreenText": "Every one wrapped by hand",
+              "broll": ""
+            },
+            {
+              "clip": 3,
+              "seconds": 4,
+              "shot": "Stack of boxes by the door",
+              "onScreenText": "See you soon 💛",
+              "broll": ""
+            }
+          ],
+          "audio": "Upbeat trending track, fast cuts on the beat.",
+          "reelNotes": "",
+          "clips": [],
+          "feedOrder": null,
+          "actual": null,
+          "id": "p-1203",
+          "date": "2026-12-03",
+          "time": "19:30",
+          "format": "reel",
+          "pillar": "Brand story",
+          "title": "Packing 300 orders",
+          "hook": "What 300 orders look like at 11 pm.",
+          "concept": "Time-lapse of the team packing the December rush, ending on the stack of boxes.",
+          "why": "Process reels average 31,533 reach, your widest format.",
+          "inspiredBy": "Your reel 'Pouring day, Bandra studio' (26 Nov 2026)",
+          "slides": [
+            {
+              "order": 1,
+              "image": "",
+              "text": "300 orders\nat 11 pm",
+              "layout": "reelcover"
+            }
+          ],
+          "caption": "What 300 orders look like at 11 pm. 📦\n\nEvery box wrapped by hand. Thank you for the December love.",
+          "hashtags": [
+            "#behindthescenes",
+            "#smallbusinessindia",
+            "#packingorders",
+            "#diyaanddusk",
+            "#handmade"
+          ],
+          "firstComment": "Gift-wrap is free until 20 Dec.",
+          "checklist": [
+            {
+              "text": "Film the packing night",
+              "done": true
+            }
+          ],
+          "status": "scheduled",
+          "changeRequests": [],
+          "movedFrom": null,
+          "reelStatus": "ready",
+          "updatedAt": "2026-11-25T11:00:00+05:30"
+        },
+        {
+          "shotList": [],
+          "audio": "",
+          "reelNotes": "",
+          "clips": [],
+          "feedOrder": null,
+          "actual": null,
+          "id": "p-1206",
+          "date": "2026-12-06",
+          "time": "11:00",
+          "format": "carousel",
+          "pillar": "Product",
+          "title": "Which scent are you?",
+          "hook": "Pick your evening, we'll pick your candle.",
+          "concept": "A quiz-style carousel mapping evening moods to scents.",
+          "why": "Scent-led carousels got 512 saves ('Monsoon Chai').",
+          "inspiredBy": "Your carousel 'Scent notes: Monsoon Chai' (19 Nov 2026)",
+          "slides": [
+            {
+              "order": 1,
+              "image": "",
+              "text": "Which scent are you?\nPick your evening",
+              "layout": "cover"
+            },
+            {
+              "order": 2,
+              "image": "",
+              "text": "Rain on the window?\nMonsoon Chai",
+              "layout": "content"
+            },
+            {
+              "order": 3,
+              "image": "",
+              "text": "Book and blanket?\nSandalwood & Vetiver",
+              "layout": "content"
+            },
+            {
+              "order": 4,
+              "image": "",
+              "text": "Tell us yours\nComment your evening, we'll reply with a scent.",
+              "layout": "cta"
+            }
+          ],
+          "caption": "Pick your evening, we'll pick your candle. 🕯️\n\nTell us yours in the comments and we'll reply with a match.",
+          "hashtags": [
+            "#candlequiz",
+            "#soycandles",
+            "#cozyevenings",
+            "#diyaanddusk",
+            "#homefragrance"
+          ],
+          "firstComment": "We reply to every comment until Sunday night.",
+          "checklist": [
+            {
+              "text": "Reply to comments on 6–7 Dec",
+              "done": false
+            }
+          ],
+          "status": "approved",
+          "changeRequests": [],
+          "movedFrom": null,
+          "reelStatus": null,
+          "updatedAt": "2026-11-25T11:00:00+05:30"
+        },
+        {
+          "shotList": [],
+          "audio": "",
+          "reelNotes": "",
+          "clips": [],
+          "feedOrder": null,
+          "actual": null,
+          "id": "p-1210",
+          "date": "2026-12-10",
+          "time": "19:30",
+          "format": "single",
+          "pillar": "Community",
+          "title": "Your December rituals",
+          "hook": "What's your December ritual?",
+          "concept": "Simple prompt card asking followers about their December traditions.",
+          "why": "No-sell prompts drive comments ('Studio cat' had 88).",
+          "inspiredBy": "Your post 'Studio cat, Mishti' (28 Oct 2026)",
+          "slides": [
+            {
+              "order": 1,
+              "image": "",
+              "text": "What's your December ritual?\nTell us below 👇",
+              "layout": "single"
+            }
+          ],
+          "caption": "What's your December ritual? Plum cake from the same bakery every year? A Goa trip? Tell us below 👇",
+          "hashtags": [
+            "#decemberdiaries",
+            "#communitylove",
+            "#diyaanddusk",
+            "#mumbai",
+            "#rituals"
+          ],
+          "firstComment": "Ours: Kesar Dusk and a very long chai.",
+          "checklist": [],
+          "status": "approved",
+          "changeRequests": [],
+          "movedFrom": null,
+          "reelStatus": null,
+          "updatedAt": "2026-11-25T11:00:00+05:30"
+        },
+        {
+          "shotList": [],
+          "audio": "",
+          "reelNotes": "",
+          "clips": [],
+          "feedOrder": null,
+          "actual": null,
+          "id": "p-1213",
+          "date": "2026-12-13",
+          "time": "11:00",
+          "format": "carousel",
+          "pillar": "Product",
+          "title": "How to make a candle last 50 hours (part 2)",
+          "hook": "You asked for more. Four more ways to stretch your candle.",
+          "concept": "Follow-up to the best-saved post with four new tips.",
+          "why": "Part 1 had 640 saves; follow-ups to a top post reuse proven demand.",
+          "inspiredBy": "Your carousel 'How to make a candle last 50 hours' (29 Nov 2026)",
+          "slides": [
+            {
+              "order": 1,
+              "image": "",
+              "text": "Make it last, part 2\nFour more tips",
+              "layout": "cover"
+            },
+            {
+              "order": 2,
+              "image": "",
+              "text": "Keep it out of the fan\nDrafts make it burn unevenly.",
+              "layout": "content"
+            },
+            {
+              "order": 3,
+              "image": "",
+              "text": "Lid on after burning\nIt keeps the scent in the wax.",
+              "layout": "content"
+            },
+            {
+              "order": 4,
+              "image": "",
+              "text": "Save part 1 and 2\nYour candle will thank you.",
+              "layout": "cta"
+            }
+          ],
+          "caption": "You asked for more. Four more ways to stretch your candle to 50 hours. Save it next to part 1.",
+          "hashtags": [
+            "#candlecare",
+            "#candletips",
+            "#soycandles",
+            "#diyaanddusk",
+            "#homeindia"
+          ],
+          "firstComment": "Part 1 is pinned on our grid.",
+          "checklist": [],
+          "status": "approved",
+          "changeRequests": [],
+          "movedFrom": null,
+          "reelStatus": null,
+          "updatedAt": "2026-11-25T11:00:00+05:30"
+        },
+        {
+          "shotList": [
+            {
+              "clip": 1,
+              "seconds": 5,
+              "shot": "Gift box being wrapped",
+              "onScreenText": "Order by 20 Dec",
+              "broll": ""
+            },
+            {
+              "clip": 2,
+              "seconds": 5,
+              "shot": "Box with bow, door",
+              "onScreenText": "Free gift wrap",
+              "broll": ""
+            }
+          ],
+          "audio": "Festive instrumental trending that week.",
+          "reelNotes": "",
+          "clips": [],
+          "feedOrder": null,
+          "actual": null,
+          "id": "p-1217",
+          "date": "2026-12-17",
+          "time": "19:30",
+          "format": "reel",
+          "pillar": "Launch & Sales",
+          "title": "Last day for Christmas delivery",
+          "hook": "Order by 20 Dec for Christmas delivery.",
+          "concept": "Short reel showing a gift box being wrapped, with the order deadline.",
+          "why": "Deadline reminders need reach; reels have your highest reach.",
+          "inspiredBy": "Your reel 'Pouring day, Bandra studio' (26 Nov 2026)",
+          "slides": [
+            {
+              "order": 1,
+              "image": "",
+              "text": "Order by 20 Dec\nfor Christmas",
+              "layout": "reelcover"
+            }
+          ],
+          "caption": "Order by 20 Dec for Christmas delivery in metro cities. 🎄 Free gift wrap, link in bio.",
+          "hashtags": [
+            "#christmasgifts",
+            "#giftideasindia",
+            "#soycandles",
+            "#diyaanddusk",
+            "#shopsmall"
+          ],
+          "firstComment": "Non-metro cities: order by 17 Dec.",
+          "checklist": [
+            {
+              "text": "Film the wrapping clip",
+              "done": false
+            }
+          ],
+          "status": "approved",
+          "changeRequests": [],
+          "movedFrom": null,
+          "reelStatus": "to film",
+          "updatedAt": "2026-11-25T11:00:00+05:30"
+        },
+        {
+          "shotList": [],
+          "audio": "",
+          "reelNotes": "",
+          "clips": [],
+          "feedOrder": null,
+          "actual": null,
+          "id": "p-1224",
+          "date": "2026-12-24",
+          "time": "18:00",
+          "format": "single",
+          "pillar": "Brand story",
+          "title": "Merry Christmas from the studio",
+          "hook": "Merry Christmas from all seven of us.",
+          "concept": "Warm team greeting with the studio lit by candles.",
+          "why": "Holiday greetings work best when they're about people, not products.",
+          "inspiredBy": "Your post 'Studio cat, Mishti' (28 Oct 2026)",
+          "slides": [
+            {
+              "order": 1,
+              "image": "",
+              "text": "Merry Christmas\nfrom all seven of us",
+              "layout": "single"
+            }
+          ],
+          "caption": "Merry Christmas from all seven of us at the Bandra studio. 🎄 Thank you for a beautiful year.",
+          "hashtags": [
+            "#merrychristmas",
+            "#teamdiyaanddusk",
+            "#diyaanddusk",
+            "#mumbai",
+            "#thankyou"
+          ],
+          "firstComment": "Studio closed 25–27 Dec. Orders ship from 28 Dec.",
+          "checklist": [],
+          "status": "awaiting",
+          "changeRequests": [],
+          "movedFrom": null,
+          "reelStatus": null,
+          "updatedAt": "2026-11-25T11:00:00+05:30"
+        },
+        {
+          "shotList": [],
+          "audio": "",
+          "reelNotes": "",
+          "clips": [],
+          "feedOrder": null,
+          "actual": null,
+          "id": "p-1229",
+          "date": "2026-12-29",
+          "time": "19:30",
+          "format": "carousel",
+          "pillar": "Community",
+          "title": "2026, thank you",
+          "hook": "2026 in 5 numbers.",
+          "concept": "Year-in-review carousel using real studio numbers (to be supplied).",
+          "why": "Year-end recaps are shared widely. Numbers must come from the client; nothing is assumed.",
+          "inspiredBy": "No direct reference",
+          "slides": [
+            {
+              "order": 1,
+              "image": "",
+              "text": "2026, thank you\nOur year in 5 numbers",
+              "layout": "cover"
+            },
+            {
+              "order": 2,
+              "image": "",
+              "text": "[Candles poured in 2026]\nTo be confirmed by the studio",
+              "layout": "content"
+            },
+            {
+              "order": 3,
+              "image": "",
+              "text": "Thank you\nSee you in 2027",
+              "layout": "cta"
+            }
+          ],
+          "caption": "2026 in five numbers. [Numbers to be confirmed by the studio.] Thank you for every order, every tag and every comment. See you in 2027. 💛",
+          "hashtags": [
+            "#yearinreview",
+            "#thankyou2026",
+            "#diyaanddusk",
+            "#smallbusinessindia",
+            "#soycandles"
+          ],
+          "firstComment": "",
+          "checklist": [
+            {
+              "text": "Send the real 2026 numbers by 22 Dec",
+              "done": false
+            }
+          ],
+          "status": "awaiting",
+          "changeRequests": [],
+          "movedFrom": null,
+          "reelStatus": null,
+          "updatedAt": "2026-11-25T11:00:00+05:30"
+        }
+      ],
+      "todos": [
+        {
+          "id": "d1",
+          "text": "Film the Christmas delivery reel",
+          "due": "2026-12-15",
+          "hint": "Make the 17 Dec reel a single image.",
+          "postId": "p-1217",
+          "done": false
+        },
+        {
+          "id": "d2",
+          "text": "Send the real 2026 numbers for the year-end carousel",
+          "due": "2026-12-22",
+          "hint": "We poured about 9,000 candles in 2026.",
+          "postId": "p-1229",
+          "done": false
+        },
+        {
+          "id": "d3",
+          "text": "Approve January's plan",
+          "due": "2026-12-20",
+          "hint": "Approve everything in January except the reels.",
+          "postId": "",
+          "done": false
+        }
+      ],
+      "report": null,
+      "createdAt": "2026-11-25T11:00:00+05:30"
+    },
+    {
+      "id": "pao-republic--2027-01",
+      "clientId": "pao-republic",
+      "month": "2027-01",
+      "summary": "",
+      "keyDates": [],
+      "posts": [],
+      "todos": [],
+      "report": null,
+      "createdAt": "2026-12-02T11:00:00+05:30"
+    }
+  ]
+}
