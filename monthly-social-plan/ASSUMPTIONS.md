@@ -14,3 +14,15 @@
 12. **"Republish"** for data means writing to the page's shared database (live for everyone at once); the page code is only re-published when `app/` changes.
 13. **Route names:** Settings lives at `#setup` because claude.ai reserves `#settings`.
 14. **Agency name** "Finomes", city Mumbai, team display name "Finomes Team" — change in Settings.
+
+## Online version (WordPress plugin)
+
+15. **Built as a WordPress plugin** because the site is already on Hostinger WordPress. A separate WordPress install on `plan.finomes.com` is recommended, so client logins stay off the main website. It also works on the main site at `/plan/`.
+16. **Logins are WordPress accounts.** The team = Administrators, Editors and the "Social Plan team" role. Clients get the "Social Plan client" role linked to one or more brands. Clients never see wp-admin or the admin bar.
+17. **Clients see only what was sent to them:** their own brands, no drafts, no internal to-dos. The server lets them do three things only: approve, undo an approval, and add a change request (stamped with their name). Everything else is refused with 403.
+18. **Live updates use polling** every 4 seconds while the page is open (30 s in a background tab), because shared hosting has no websockets. Every write names the version it last saw, so two people can't silently overwrite each other.
+19. **Notifications are digests:** changes within a 3-minute window (adjustable) go out as one email/WhatsApp per person. Clients hear about: posts ready for review, changes made, scheduled, live. The team hears about: approvals, undone approvals, change requests.
+20. **WhatsApp needs a pre-approved template** (`plan_update`, 4 variables) on Meta Cloud API, Interakt or AiSensy. Meta's per-conversation fees apply. Provider API formats were implemented from their public docs; the "Send test WhatsApp" button confirms yours works.
+21. **Email goes through WordPress (`wp_mail`).** For inbox delivery, use WP Mail SMTP with a Hostinger mailbox (smtp.hostinger.com, SSL 465).
+22. **Uploads go to the WordPress Media Library** (images and videos only, size limit in settings). Exported PNGs are made in the browser, which needs the images on the same domain. A media-offload/CDN plugin that moves images to another domain would block that.
+23. **Claude connects with a WordPress Application Password** for a team user. The password is kept in `.live/wp-credentials.json` (git-ignored) or entered through the session's credential form.

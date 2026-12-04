@@ -1,5 +1,8 @@
 {
+  "backend": "artifact",
   "artifactUrl": "https://claude.ai/artifact/1uNutg5TEkRQU1HcMpMPLs",
+  "wpUrl": "",
+  "wpUser": "",
   "agency": "Finomes",
   "city": "Mumbai",
   "timezone": "Asia/Kolkata"

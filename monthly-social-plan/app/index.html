@@ -371,6 +371,15 @@ code.cmd { background: var(--surface-2); padding: 2px 7px; border-radius: 6px; f
   .day { min-height: 54px; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; scroll-behavior: auto !important; } }
+
+.upds{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.upd{display:grid;grid-template-columns:10px 1fr;gap:8px;font-size:13px;line-height:1.4}
+.upd .dot{margin-top:5px}
+.upd .link-btn{font-size:13px;text-align:left}
+.upd-d{font-size:12px;margin-top:2px;overflow-wrap:anywhere}
+.upd-m{font-size:11px;margin-top:2px}
+button.avatar{border:0;cursor:pointer;font-family:inherit;padding:0}
+@media (max-width: 760px){.wp-mode .rail [data-act=toggleTheme]{display:none}.wp-mode button.avatar{display:grid;width:38px;height:38px;margin:0}}
 </style>
 
 <div id="root"><div class="loading"><div><h2 style="font-family: var(--serif)">Monthly Social Plan</h2><p>Loading your plans…</p></div></div></div>

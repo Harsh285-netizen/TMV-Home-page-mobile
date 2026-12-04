@@ -6,6 +6,9 @@
 (function () {
   "use strict";
   var R = window.SlideRenderer;
+  var WP = window.MSPWP || null; // set when the page runs on the WordPress plugin
+  function reviser() { return WP && S.readOnly ? agencyName() : "Claude"; }
+  function agencyName() { return (WP && WP.config.agency) || S.settings.agencyName || "the agency"; }
   var root = document.getElementById("root");
 
   // ================================================================ utils
@@ -390,7 +393,7 @@
         return false;
       }
     }
-    if (window.claude) { toast("Downloads aren't available in this view."); return false; }
+    if (window.claude && !WP) { toast("Downloads aren't available in this view."); return false; }
     var a = document.createElement("a");
     a.href = URL.createObjectURL(blob);
     a.download = filename;
@@ -487,12 +490,12 @@
     }
     var dark = isDark();
     return '<aside class="rail" aria-label="Navigation">' +
-      '<button class="client-btn" data-act="clientMenu" aria-label="Switch client: ' + esc(c ? c.name : "none") + '" ' + (S.readOnly ? "disabled" : "") + ">" + logoHtml(c) + (S.readOnly ? "" : '<span class="chev">⇅</span>') + "</button>" +
+      '<button class="client-btn" data-act="clientMenu" aria-label="Switch client: ' + esc(c ? c.name : "none") + '" ' + (canSwitch() ? "" : "disabled") + ">" + logoHtml(c) + (canSwitch() ? '<span class="chev">⇅</span>' : "") + "</button>" +
       "<nav>" + btn("plan", "Plan", toReview || "", false) + btn("grid", "Instagram grid", "", false) + btn("calendar", "Calendar", "", false) + btn("reels", "Reel Studio", "", true) + btn("requests", "Requests inbox", nOpen || "", true) + "</nav>" +
       '<div class="spacer"></div>' +
       btn("setup", "Settings", "", true) +
       '<button class="rail-btn" data-act="toggleTheme" aria-label="Switch to ' + (dark ? "light" : "dark") + ' mode">' + (dark ? ICON.sun : ICON.moon) + '<span class="tip">' + (dark ? "Light" : "Dark") + " mode</span></button>" +
-      '<div class="avatar" title="' + esc(S.user.name || S.settings.userName || "You") + '">' + esc(S.user.initials || initials(S.settings.userName || S.settings.agencyName || "F")) + "</div>" +
+      (WP ? '<button class="avatar" data-act="accountMenu" aria-label="Account: ' + esc(S.user.name || "you") + '" title="' + esc(S.user.name || "Account") + '">' + esc(S.user.initials || "?") + "</button>" : '<div class="avatar" title="' + esc(S.user.name || S.settings.userName || "You") + '">' + esc(S.user.initials || initials(S.settings.userName || S.settings.agencyName || "F")) + "</div>") +
       "</aside>";
   }
 
@@ -535,7 +538,7 @@
       '<div class="label">' + esc(c.name) + " · " + ps.length + " posts · " + reels + " reels · " + approved + " approved</div>" +
       '<h1 id="plan-title"><em>' + esc(month ? monthName(month) : "") + "</em> Social Plan</h1>" +
       '<div class="steps">' +
-      '<div class="step"><b>01</b><p>Claude plans and designs next month from what works on your feed.</p></div>' +
+      '<div class="step"><b>01</b><p>' + (WP && S.readOnly ? esc(agencyName()) : "Claude") + ' plans and designs next month from what works on your feed.</p></div>' +
       '<div class="step"><b>02</b><p>You approve each post, or say what to change.</p></div>' +
       '<div class="step"><b>03</b><p>Approved posts go to ' + esc(SCHEDULERS[c.scheduler] || "the scheduler") + " with auto-post off. Reels get edited in Reel Studio.</p></div>" +
       "</div>" + (p && p.summary ? '<p class="muted" style="margin:16px 0 0;max-width:72ch">' + esc(p.summary) + "</p>" : "") + "</div>" +
@@ -700,25 +703,40 @@
     else if (x.status === "approved") btns = '<button class="btn" data-act="unapprove">Undo approval</button><button class="btn warn" data-act="openRequest">Request changes</button>' + (S.readOnly ? "" : '<button class="btn" data-act="markScheduled">Mark scheduled</button>');
     else if (x.status === "scheduled") btns = S.readOnly ? "" : '<button class="btn" data-act="markPosted">Mark posted</button><button class="btn ghost" data-act="backToApproved">Back to approved</button>';
     else if (x.status === "posted") btns = S.readOnly ? "" : '<button class="btn ghost" data-act="backToApproved">Not posted yet</button>';
-    var form = S.requestOpen ? '<div class="field"><span>What should change? Be specific: Claude uses this note for the next revision.</span><textarea id="req-note" rows="3" placeholder="e.g. Swap the second slide for a photo of the founder, and make the hook shorter.">' + esc(draft("req", "")) + '</textarea></div><div class="row" style="justify-content:flex-start"><button class="btn primary" data-act="submitRequest">Save request</button><button class="btn" data-act="cancelRequest">Cancel</button></div>' : "";
+    var form = S.requestOpen ? '<div class="field"><span>What should change? Be specific: ' + esc(reviser()) + ' uses this note for the next revision.</span><textarea id="req-note" rows="3" placeholder="e.g. Swap the second slide for a photo of the founder, and make the hook shorter.">' + esc(draft("req", "")) + '</textarea></div><div class="row" style="justify-content:flex-start"><button class="btn primary" data-act="submitRequest">Save request</button><button class="btn" data-act="cancelRequest">Cancel</button></div>' : "";
     var reqs = (x.changeRequests || []).slice().reverse().map(function (r) {
       var i = x.changeRequests.indexOf(r);
       return '<div class="req' + (r.resolved ? " resolved" : "") + '">' + esc(r.note) + "<small>" + esc(r.by || "") + " · " + fmtStamp(r.at) + " · " + (r.resolved ? "Resolved" + (r.reply ? ": " + esc(r.reply) : "") : "Open") + (S.readOnly ? "" : ' · <button class="link-btn" data-act="' + (r.resolved ? "reopenReq" : "resolveReq") + '" data-id="' + x.id + '" data-index="' + i + '">' + (r.resolved ? "Reopen" : "Mark resolved") + "</button>") + "</small></div>";
     }).join("");
     var label = x.status === "approved" ? (reel ? "Shot list approved. Film it, then edit in Reel Studio." : "Approved. Ready to export to " + (SCHEDULERS[(client() || {}).scheduler] || "the scheduler") + ".") :
-      x.status === "changes" ? "Changes requested. Claude will revise this post." :
+      x.status === "changes" ? "Changes requested. " + reviser() + " will revise this post." :
       x.status === "scheduled" ? "In the scheduler, auto-post off." :
       x.status === "posted" ? "Posted." : x.status === "draft" ? "Draft. Not yet sent for approval." : "Waiting for your approval.";
     return '<div class="approve" id="approval"><div class="row"><div><div class="label">Approval</div><div style="font-weight:600">' + esc(label) + '</div></div><div class="row">' + btns + "</div></div>" + form + (reqs ? '<div class="sub"><div class="label">Change requests</div>' + reqs + "</div>" : "") + "</div>";
   }
 
   // ---------------------------------------------------------------- sidebar
+  var ACT = {
+    sent: ["Ready for review", "awaiting"], revised: ["Changes made", "approved"], approved: ["Approved", "approved"], unapproved: ["Approval undone", "awaiting"],
+    change_requested: ["Changes requested", "changes"], scheduled: ["Scheduled", "approved"], posted: ["Live on Instagram", "approved"],
+  };
+  function updatesHtml(c) {
+    if (!WP || !c) return "";
+    var list = WP.activity(c.id).slice(0, 12);
+    var items = list.map(function (a) {
+      var t = ACT[a.type] || [a.type, "draft"];
+      var exists = allClientPosts().some(function (x) { return x.id === a.post_id; });
+      return '<li class="upd"><i class="dot ' + t[1] + '" aria-hidden="true"></i><div style="min-width:0"><div><b>' + esc(t[0]) + "</b> · " + (exists ? '<button class="link-btn" data-act="select" data-id="' + esc(a.post_id) + '" data-scroll="1">' + esc(a.title) + "</button>" : esc(a.title)) + "</div>" +
+        (a.detail ? '<div class="muted upd-d">' + esc(a.detail) + "</div>" : "") + '<div class="muted upd-m">' + esc(a.actor_name || "") + (a.actor_name ? " · " : "") + fmtStamp(a.created_at) + "</div></div></li>";
+    }).join("");
+    return '<div class="card" id="updates"><div class="label" style="margin-bottom:4px">Latest updates</div>' + (items ? '<ul class="upds">' + items + "</ul>" : '<p class="muted" style="margin:0;font-size:13px">Approvals, change requests and scheduling show up here as they happen.</p>') + "</div>";
+  }
   function sidebarHtml(c, p, ps) {
     var awaiting = ps.filter(function (x) { return x.status === "awaiting"; });
     var open = openRequests(ps);
     var auto = [];
     if (awaiting.length) auto.push({ id: "auto-await", text: awaiting.length + (awaiting.length === 1 ? " post is" : " posts are") + " waiting for your approval", go: "awaiting", goLabel: "Go to the posts", hint: "Approve all the " + monthName(p.month) + " carousels, I'll review the reels myself.", due: null, auto: true });
-    if (open) auto.push({ id: "auto-req", text: open + " change request" + (open === 1 ? " is" : "s are") + " waiting for Claude", go: "requests", goLabel: "Open the inbox", hint: "/revise all open requests for " + c.name, due: null, auto: true });
+    if (open) auto.push({ id: "auto-req", text: open + " change request" + (open === 1 ? " is" : "s are") + " waiting for " + (S.readOnly ? esc(agencyName()) : "Claude"), go: "requests", goLabel: "Open the inbox", hint: "/revise all open requests for " + c.name, due: null, auto: true });
     var todos = auto.concat((p.todos || []).slice().sort(function (a, b) { return (a.done - b.done) || String(a.due || "").localeCompare(String(b.due || "")); }));
     var t = today();
     var todoHtml = todos.map(function (td) {
@@ -741,13 +759,14 @@
     var other = ps.filter(function (x) { return !pillars.some(function (pl) { return pl.name === x.pillar; }); }).length;
 
     return '<div class="card"><details class="how" id="how"' + (lsGet("msp:how", true) ? " open" : "") + '><summary>How this page works</summary><ol>' +
-      "<li>Claude plans next month from what worked on " + esc(c.handle) + "'s feed, the brand kit and the key dates.</li>" +
-      "<li>Open each post below. Approve it, or press <b>Request changes</b> and say what to change. Claude reads your note when it revises.</li>" +
+      "<li>" + (WP && S.readOnly ? esc(agencyName()) : "Claude") + " plans next month from what worked on " + esc(c.handle) + "'s feed, the brand kit and the key dates.</li>" +
+      "<li>Open each post below. Approve it, or press <b>Request changes</b> and say what to change. " + (S.readOnly ? esc(agencyName()) + " reads your note and sends the post back when it's updated." : "Claude reads your note when it revises.") + "</li>" +
       "<li>Drag posts on the calendar or the grid to change days.</li>" +
       "<li>Approved posts are exported to " + esc(SCHEDULERS[c.scheduler] || "the scheduler") + " with auto-post off. Reels go to Reel Studio for editing.</li>" +
       "<li>Every change saves automatically.</li></ol></details></div>" +
       '<div class="card"><div class="label" style="margin-bottom:6px">Month</div><label class="sr" for="month-side">Month</label><select id="month-side" data-change="month">' + monthOptions(p.month) + '</select><p class="muted" style="font-size:12px;margin:6px 0 0">Switch months here. Past plans stay saved.</p></div>' +
       '<div class="card"><div class="label" style="margin-bottom:4px">To do this month</div>' + todoHtml + "</div>" +
+      updatesHtml(c) +
       '<div class="card"><div class="label">Pillar mix</div><p class="muted" style="font-size:12px;margin:4px 0 0">Posts this month against the target. The line marks the target.</p>' + bars + (other ? '<p class="muted" style="font-size:12px">' + other + " post(s) use a pillar that isn't in Settings.</p>" : "") + "</div>";
   }
 
@@ -838,13 +857,15 @@
       '<button class="btn sm" data-act="addPillar" style="align-self:start">+ Pillar</button>' +
       '<h3 style="margin-top:10px">Posting</h3><div class="grid2"><label class="field"><span>Posts per week</span><input type="number" min="1" max="14" id="ppw" data-set="postingFrequency.postsPerWeek" data-type="int" value="' + esc(c.postingFrequency.postsPerWeek) + '"></label><label class="field"><span>Best times (from /analyze-feed)</span><input type="text" id="besttimes" data-set="postingFrequency.bestTimes" data-type="csv" value="' + esc((c.postingFrequency.bestTimes || []).join(", ")) + '" placeholder="Tue 19:30, Sun 11:00"></label></div>' +
       '<h3 style="margin-top:10px">Scheduler</h3><div class="seg" role="group" aria-label="Scheduler">' + Object.keys(SCHEDULERS).map(function (s) { return '<button data-act="setScheduler" data-val="' + s + '" aria-pressed="' + (c.scheduler === s) + '">' + SCHEDULERS[s] + "</button>"; }).join("") + '</div><p class="muted" style="font-size:12px;margin:0">Exports always have auto-post off. You confirm each post in the scheduler.</p></section>' +
+      (WP ? '<section class="card"><h3>Client access</h3><p class="muted" style="margin:0;font-size:13px">Clients log in at this address with their own account and see only their own plans: posts you have sent for approval, never drafts. They can approve or request changes, nothing else, and they get an email (and WhatsApp, if set up) when posts are ready, changed or scheduled.</p>' +
+      '<div class="copybox"><label class="sr" for="cv-link">Login address</label><input type="text" id="cv-link" readonly value="' + esc(WP.config.appUrl) + '"><button class="btn sm" data-act="copyClientLink">Copy</button></div><div class="row"><button class="btn sm" data-act="openClientView">Preview what the client sees</button>' + (WP.config.adminUrl ? '<a class="btn sm" href="' + esc(WP.config.adminUrl) + '&tab=people">Add client logins</a>' : "") + "</div></section>" :
       '<section class="card"><h3>Client view</h3><p class="muted" style="margin:0;font-size:13px">A read-only version of this plan. The client can approve posts or request changes, nothing else. Share this page with the client as a <b>Contributor</b>, then send them this link.</p>' +
       '<div class="copybox"><label class="sr" for="cv-link">Client view link</label><input type="text" id="cv-link" readonly value="' + esc(link) + '"><button class="btn sm" data-act="copyClientLink">Copy</button></div><div class="row"><button class="btn sm" data-act="openClientView">Preview client view</button></div>' +
-      '<label class="field"><span>Page link on claude.ai (paste once, used to build the client link)</span><input type="text" id="art-url" data-setting="artifactUrl" value="' + esc(S.settings.artifactUrl || "") + '" placeholder="https://claude.ai/artifact/…"></label></section>' +
+      '<label class="field"><span>Page link on claude.ai (paste once, used to build the client link)</span><input type="text" id="art-url" data-setting="artifactUrl" value="' + esc(S.settings.artifactUrl || "") + '" placeholder="https://claude.ai/artifact/…"></label></section>') +
       '<section class="card"><h3>Clients</h3><div>' + clientsList + '</div><button class="btn sm primary" data-act="newClient" style="align-self:start">+ Add a client</button></section>' +
       '<section class="card"><h3>Agency and data</h3><div class="grid2"><label class="field"><span>Agency name</span><input type="text" id="ag-name" data-setting="agencyName" value="' + esc(S.settings.agencyName || "") + '"></label><label class="field"><span>Your name (for the avatar)</span><input type="text" id="ag-user" data-setting="userName" value="' + esc(S.settings.userName || "") + '"></label></div>' +
       '<div class="row"><button class="btn sm" data-act="backup">Download backup (.json)</button><label class="btn sm">Restore from backup<input type="file" accept="application/json,.json" hidden data-upload="backup"></label><button class="btn sm" data-act="loadDemo">Load sample client</button></div>' +
-      '<p class="muted" style="font-size:12px;margin:0">Saved ' + (S.mode === "db" ? "on claude.ai, shared with everyone who can open this page." : "in this browser only (local mode).") + "</p></section>" +
+      '<p class="muted" style="font-size:12px;margin:0">Saved ' + (WP ? "on your WordPress site, shared live with your team and clients." : S.mode === "db" ? "on claude.ai, shared with everyone who can open this page." : "in this browser only (local mode).") + "</p></section>" +
       "</div>";
     function field(label, path, val, type) { return '<label class="field"><span>' + label + '</span><input type="' + (type || "text") + '" id="cf-' + path + '" data-set="' + path + '"' + (type === "number" ? ' data-type="intnull" min="0"' : "") + ' value="' + esc(val == null ? "" : val) + '"></label>'; }
     function area(label, path, val, rows, kind) { return '<label class="field"><span>' + label + '</span><textarea id="cf-' + path.replace(/\./g, "-") + '" rows="' + rows + '" data-set="' + path + '"' + (kind ? ' data-type="' + kind + '"' : "") + ">" + esc(val || "") + "</textarea></label>"; }
@@ -947,11 +968,19 @@
     if (im) im.src = cv.toDataURL("image/png");
   }
 
+  function canSwitch() { return !S.readOnly || (WP && !location.hash.match(/^#client-view-/) && S.clients.length > 1); }
   function clientMenu() {
-    if (S.readOnly) return;
+    if (!canSwitch()) return;
     openModal('<div class="modal"><h2>Switch client</h2><div>' + S.clients.map(function (x) {
       return '<button class="prow" style="grid-template-columns:44px 1fr auto" data-act="switchClient" data-id="' + x.id + '" aria-current="' + (x.id === S.clientId) + '"><span style="width:44px;height:44px;display:inline-block;border-radius:12px;overflow:hidden">' + logoHtml(x, 16) + '</span><span><span class="t">' + esc(x.name) + '</span><span class="m">' + esc(x.handle) + (x.demo ? " · sample" : "") + "</span></span>" + (x.id === S.clientId ? '<span class="pill approved">Current</span>' : "") + "</button>";
-    }).join("") + '</div><div class="foot"><button class="btn" data-act="newClient">+ Add a client</button><button class="btn primary" data-act="closeModal">Done</button></div></div>');
+    }).join("") + '</div><div class="foot">' + (S.readOnly ? "" : '<button class="btn" data-act="newClient">+ Add a client</button>') + '<button class="btn primary" data-act="closeModal">Done</button></div></div>');
+  }
+  function accountMenu() {
+    if (!WP) return;
+    var C = WP.config, me = C.me || {};
+    openModal('<div class="modal"><h2>' + esc(me.name || "Your account") + '</h2><p class="muted" style="margin:0">' + esc(me.email || "") + " · " + (me.role === "team" ? esc(agencyName()) + " team" : "Client") + "</p>" +
+      (me.role === "client" ? '<p style="margin:0;font-size:14px">You get an email when posts are ready for you, when changes are made and when posts are scheduled. To change how you are contacted, reply to any of those emails.</p>' : "") +
+      '<div class="foot"><button class="btn" data-act="toggleTheme">' + (isDark() ? "Light" : "Dark") + ' mode</button>' + (C.adminUrl ? '<a class="btn" href="' + esc(C.adminUrl) + '">People &amp; notifications</a>' : "") + (C.profileUrl ? '<a class="btn" href="' + esc(C.profileUrl) + '">Profile</a>' : "") + '<a class="btn primary" href="' + esc(C.logoutUrl) + '">Log out</a></div></div>');
   }
 
   function newClientModal() {
@@ -1151,6 +1180,7 @@
       applyTheme(); render();
     },
     clientMenu: clientMenu,
+    accountMenu: accountMenu,
     switchClient: function (el) { closeModal(); switchClient(el.dataset.id); },
     newClient: function () { if (!S.canAdmin) return toast("Only editors of this page can add clients."); newClientModal(); },
     select: function (el) { selectPost(el.dataset.id, el.dataset.scroll === "1" || window.innerWidth < 1100 && el.classList.contains("prow")); },
@@ -1191,7 +1221,7 @@
       nx.changeRequests = (nx.changeRequests || []).concat([{ note: note, at: new Date().toISOString(), resolved: false, by: requester() }]);
       nx.status = "changes";
       S.requestOpen = false; delete S.drafts.req;
-      commitPost(nx, "Request saved. Claude will use it for the next revision.");
+      commitPost(nx, "Request saved. " + reviser() + " will use it for the next revision.");
     },
     resolveReq: function (el) { reqResolved(el.dataset.id, Number(el.dataset.index), true); },
     reopenReq: function (el) { reqResolved(el.dataset.id, Number(el.dataset.index), false); },
@@ -1257,6 +1287,7 @@
     copyCmd: function (el) { copyText(el.dataset.cmd, "Command"); },
     copyClientLink: function () {
       var c = client();
+      if (WP) { copyText(WP.config.appUrl, "Login address"); return; }
       if (!S.settings.artifactUrl) { toast("Paste this page's claude.ai link in Settings → Client view first."); location.hash = "setup"; return; }
       copyText(clientLink(c), "Client view link");
     },
@@ -1265,7 +1296,7 @@
     loadDemo: async function () {
       if (S.clients.some(function (c) { return c.id === "diya-dusk"; }) && !(await confirmBox("Reload the sample client?", "This resets the sample clients (Diya & Dusk, Pao Republic) to their original data. Your other clients aren't touched.", "Reload sample"))) return;
       try {
-        var seed = await (await fetch("seed.json")).json();
+        var seed = await (await fetch((WP ? WP.config.assetBase : "") + "seed.json")).json();
         if (S.mode === "db") {
           // keep current settings and other clients: only write the sample docs
           seed.settings = Object.assign({}, seed.settings, S.settings);
@@ -1432,7 +1463,8 @@
   async function storeFile(f, kind) {
     var isVideo = /^video\//.test(f.type);
     if (caps.assets) {
-      if (f.size > 20 * 1024 * 1024) throw new Error(f.name + " is over 20 MB. Trim or compress it first.");
+      var maxMb = WP ? (WP.config.maxUploadMb || 50) : 20;
+      if (f.size > maxMb * 1024 * 1024) throw new Error(f.name + " is over " + maxMb + " MB. Trim or compress it first.");
       toast("Uploading " + f.name + "…");
       var res = await caps.assets.upload(f);
       return res.id;
@@ -1520,6 +1552,7 @@
   // ================================================================ boot
   async function boot() {
     applyTheme();
+    if (WP) { document.documentElement.classList.add("wp-mode"); WP.onActivity(function () { render(); }); }
     firstTimer = setTimeout(function () { S.connectNote = "Saved data can't be reached yet. Showing what's loaded so far."; render(); }, 10000);
     await Store.init();
     if (S.mode === "local") { clearTimeout(firstTimer); firstTimer = null; }

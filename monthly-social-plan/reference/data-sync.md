@@ -1,5 +1,34 @@
 # Data sync: how every command reads and writes the live plan
 
+**First check `config.json` → `backend`.**
+
+## If `backend` is `"wordpress"` (the plan runs on your WordPress site)
+
+The site is `config.json` → `wpUrl`; the login is `wpUser` plus a WordPress
+Application Password kept in `.live/wp-credentials.json` as
+`{"password": "…"}` (git-ignored). If that file is missing, ask the user to
+create an Application Password (WordPress → Users → Profile → Application
+Passwords, name it "Claude") and give it to you. In a cloud session, prefer
+`request_credential` for the site's host (type `basic`) so the password never
+appears in chat. Never write the password anywhere else.
+
+1. **Pull:** `node scripts/wp-sync.mjs pull` → `data/bundle.json` (+ versions).
+2. **Edit and check:** as in section 2 below.
+3. **Push:** `node scripts/wp-sync.mjs push <args>`, where `<args>` are exactly
+   the arguments a skill gives to `db-push.mjs` (`--client`, `--month`,
+   `--posts`, `--posts-only`, `--client-only`, `--no-client`). There is no
+   ArtifactData step: the script writes to the site directly, only documents
+   that changed, all or nothing.
+4. If it reports a **Conflict**, someone changed that document on the page
+   after your pull: pull again, re-apply your change, push again. Never
+   overwrite a client's approval or change request.
+5. Status changes you push (sent for approval, resolved requests, scheduled,
+   posted) notify the client by email/WhatsApp automatically. Do not tell the
+   client separately. Link the user to `wpUrl` + `/plan/` (or the address
+   on the plugin's Start tab).
+
+Everything below applies when `backend` is `"artifact"` (the claude.ai page).
+
 The live page (URL in `config.json` → `artifactUrl`) keeps its data in the
 artifact's shared database. `data/bundle.json` is the working copy that the
 scripts edit and validate. **Every command follows the same three steps.**
